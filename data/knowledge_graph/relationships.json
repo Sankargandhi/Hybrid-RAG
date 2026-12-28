@@ -1,0 +1,1677 @@
+{
+  "metadata": {
+    "source_file": "data/farmerdata.md",
+    "input_file": "data/knowledge_graph/entities.json",
+    "generated_at_utc": "2026-12-28T20:56:15.918953+00:00",
+    "extraction_method": "deterministic row-level relationship construction from extracted facts; no LLM inference",
+    "scheme_count": 5,
+    "source_fact_count": 16,
+    "node_count": 49,
+    "relationship_count": 60,
+    "node_type_counts": {
+      "Benefit": 11,
+      "Officer": 8,
+      "Scheme": 5,
+      "Fact": 16,
+      "Eligibility": 9
+    },
+    "relationship_type_counts": {
+      "HAS_FACT": 16,
+      "HAS_BENEFIT": 11,
+      "HAS_ELIGIBILITY": 9,
+      "CONTACTS_OFFICER": 24
+    },
+    "skipped_ambiguous_officer_fact_count": 1,
+    "validation": {
+      "all_relationship_endpoints_exist": true,
+      "all_facts_linked_to_scheme": true,
+      "neo4j_imported": false
+    },
+    "review_status": "pending",
+    "important_note": "The National Food Security Mission Rice officer cell is preserved verbatim on its Fact node. Individual officer relationships are intentionally omitted for that row because the source cell has concatenated designations without reliable separators."
+  },
+  "nodes": [
+    {
+      "node_id": "benefit-a-demonstrations-paddy-sri-1-ha-100-subsidy-or-rs-6-000-ac1fb06506",
+      "node_type": "Benefit",
+      "name": "a.Demonstrations Paddy SRI (1 ha ) 100% subsidy (or) Rs.6,000/-",
+      "properties": {
+        "description": "Benefit or scheme component as written in the source table.",
+        "source": "data/farmerdata.md",
+        "source_lines": [
+          35
+        ],
+        "scheme_ids": [
+          "scheme-tamil-nadu-iamwarm-76b6695e1d"
+        ],
+        "evidence_list": [
+          "a.Demonstrations Paddy SRI (1 ha ) 100% subsidy (or) Rs.6,000/-"
+        ]
+      }
+    },
+    {
+      "node_id": "benefit-a-distribution-of-foundation-certifiedseeds-of-paddy-at-50-cost-for-the--3b75b598fe",
+      "node_type": "Benefit",
+      "name": "a.Distribution of Foundation / Certifiedseeds of Paddy at 50% cost for the production of quality seeds by farmers",
+      "properties": {
+        "description": "Benefit or scheme component as written in the source table.",
+        "source": "data/farmerdata.md",
+        "source_lines": [
+          44
+        ],
+        "scheme_ids": [
+          "scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df"
+        ],
+        "evidence_list": [
+          "a.Distribution of Foundation / Certifiedseeds of Paddy at 50% cost for the production of quality seeds by farmers"
+        ]
+      }
+    },
+    {
+      "node_id": "benefit-a-quality-seed-distribution-through-seed-village-concept-a-subsidy-of-rs-fb87803feb",
+      "node_type": "Benefit",
+      "name": "a.Quality seed Distribution through seed village concept: A subsidy of Rs.5 per kg of paddy seeds will be allowed in the sale price at the time of purchase at the Agricultural Extension Centers or 50% cost whichever is less",
+      "properties": {
+        "description": "Benefit or scheme component as written in the source table.",
+        "source": "data/farmerdata.md",
+        "source_lines": [
+          27
+        ],
+        "scheme_ids": [
+          "scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8"
+        ],
+        "evidence_list": [
+          "a.Quality seed Distribution through seed village concept: A subsidy of Rs.5 per kg of paddy seeds will be allowed in the sale price at the time of purchase at the Agricultural Extension Centers or 50% cost whichever is less"
+        ]
+      }
+    },
+    {
+      "node_id": "benefit-b-demonstrations-on-system-of-rice-intensification-assistance-for-improv-ccd6f0deec",
+      "node_type": "Benefit",
+      "name": "b. Demonstrations on System of Rice Intensification: Assistance for improved seed, Conoweeder, Marker, Bio fertilizers and Micro Nutrient Mixture - Subsidy of Rs 3000 per demonstration of 0.4 Ha each.",
+      "properties": {
+        "description": "Benefit or scheme component as written in the source table.",
+        "source": "data/farmerdata.md",
+        "source_lines": [
+          28
+        ],
+        "scheme_ids": [
+          "scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8"
+        ],
+        "evidence_list": [
+          "b. Demonstrations on System of Rice Intensification: Assistance for improved seed, Conoweeder, Marker, Bio fertilizers and Micro Nutrient Mixture - Subsidy of Rs 3000 per demonstration of 0.4 Ha each."
+        ]
+      }
+    },
+    {
+      "node_id": "benefit-b-three-days-training-on-seed-production-technology-in-three-important-p-8fd94f16e7",
+      "node_type": "Benefit",
+      "name": "b.Three Days Training on seed production technology in three important phases of the crops to farmers who receive seeds from the department @ 50% cost for production of quality Seeds. 50 farmers per training totally 8000 training per year.",
+      "properties": {
+        "description": "Benefit or scheme component as written in the source table.",
+        "source": "data/farmerdata.md",
+        "source_lines": [
+          45
+        ],
+        "scheme_ids": [
+          "scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df"
+        ],
+        "evidence_list": [
+          "b.Three Days Training on seed production technology in three important phases of the crops to farmers who receive seeds from the department @ 50% cost for production of quality Seeds. 50 farmers per training totally 8000 training per year."
+        ]
+      }
+    },
+    {
+      "node_id": "benefit-c-integrated-pest-management-demonstration-cum-training-30-farmers-per-t-7c6209f1ae",
+      "node_type": "Benefit",
+      "name": "c. Integrated Pest Management Demonstration cum Training @30 farmers per training (Farmers Field School) - A lumpsum provision of Rs.17,000 includes Honororium, Training material and conduct of field days",
+      "properties": {
+        "description": "Benefit or scheme component as written in the source table.",
+        "source": "data/farmerdata.md",
+        "source_lines": [
+          29
+        ],
+        "scheme_ids": [
+          "scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8"
+        ],
+        "evidence_list": [
+          "c. Integrated Pest Management Demonstration cum Training @30 farmers per training (Farmers Field School) - A lumpsum provision of Rs.17,000 includes Honororium, Training material and conduct of field days"
+        ]
+      }
+    },
+    {
+      "node_id": "benefit-c-supply-of-storage-bin-to-the-farmers-rs-3000-for-20-qtl-bin-and-rs-150-59d2afc523",
+      "node_type": "Benefit",
+      "name": "c. Supply of Storage Bin to the farmers. Rs.3000/- for 20 qtl bin and Rs.1500/- for 10 qtl. bin (or) 33% cost of bin",
+      "properties": {
+        "description": "Benefit or scheme component as written in the source table.",
+        "source": "data/farmerdata.md",
+        "source_lines": [
+          46
+        ],
+        "scheme_ids": [
+          "scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df"
+        ],
+        "evidence_list": [
+          "c. Supply of Storage Bin to the farmers. Rs.3000/- for 20 qtl bin and Rs.1500/- for 10 qtl. bin (or) 33% cost of bin"
+        ]
+      }
+    },
+    {
+      "node_id": "benefit-in-order-to-encourage-the-farmers-and-to-offset-the-special-efforts-take-6d46d72156",
+      "node_type": "Benefit",
+      "name": "In order to encourage the farmers and to offset the special efforts taken bythem incentive is provided for all the seeds produced by the farmers.",
+      "properties": {
+        "description": "Benefit or scheme component as written in the source table.",
+        "source": "data/farmerdata.md",
+        "source_lines": [
+          16
+        ],
+        "scheme_ids": [
+          "scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392"
+        ],
+        "evidence_list": [
+          "In order to encourage the farmers and to offset the special efforts taken bythem incentive is provided for all the seeds produced by the farmers."
+        ]
+      }
+    },
+    {
+      "node_id": "benefit-inputs-for-the-demonstration-on-improved-package-of-practice-rs-2500-dem-62369e3fda",
+      "node_type": "Benefit",
+      "name": "Inputs for the Demonstration on improved package of practice @ Rs.2500/- Demo of 0.4 ha or 50% cost whichever is less Inputs for the Demonstration on SRI @ Rs.3000/- Demo of 0.4 ha or 50% cost whichever is less Inputs for the Demonstration on Hybrid rice technology @ Rs.3000/- demo of 0.4 ha or 50% cost whichever is less Production incentive Hybrid rice seeds @ Rs.1000/-qtl Distribution subsidy of Hybrid rice seeds @ Rs.2000/-qtl or 50% cost whichever is less Incentives for Micro Nutrients @ Rs.500/-ha or 50% cost whichever is less Incentives for Conoweeder and otherFarm Implements @ Rs.3000/- implement per farmer or 50% cost whichever is less Plant Protection Chemicals and Bio-Pesticides @ of 50% subsidy or Rs.500/- ha whichever is less. Distribution of Transplanter at Rs.70,000/-(or) 50% cost whichever is less",
+      "properties": {
+        "description": "Benefit or scheme component as written in the source table.",
+        "source": "data/farmerdata.md",
+        "source_lines": [
+          53
+        ],
+        "scheme_ids": [
+          "scheme-tamil-nadu-national-food-security-mission-rice-869a742290"
+        ],
+        "evidence_list": [
+          "Inputs for the Demonstration on improved package of practice @ Rs.2500/- Demo of 0.4 ha or 50% cost whichever is less Inputs for the Demonstration on SRI @ Rs.3000/- Demo of 0.4 ha or 50% cost whichever is less Inputs for the Demonstration on Hybrid rice technology @ Rs.3000/- demo of 0.4 ha or 50% cost whichever is less Production incentive Hybrid rice seeds @ Rs.1000/-qtl Distribution subsidy of Hybrid rice seeds @ Rs.2000/-qtl or 50% cost whichever is less Incentives for Micro Nutrients @ Rs.500/-ha or 50% cost whichever is less Incentives for Conoweeder and otherFarm Implements @ Rs.3000/- implement per farmer or 50% cost whichever is less Plant Protection Chemicals and Bio-Pesticides @ of 50% subsidy or Rs.500/- ha whichever is less. Distribution of Transplanter at Rs.70,000/-(or) 50% cost whichever is less"
+        ]
+      }
+    },
+    {
+      "node_id": "benefit-paddy-premium-for-the-production-of-certified-class-seeds-rs-2-per-kg-of-542aebbfbb",
+      "node_type": "Benefit",
+      "name": "Paddy Premium for the production of Certified class seeds Rs.2/- per Kg of seed",
+      "properties": {
+        "description": "Benefit or scheme component as written in the source table.",
+        "source": "data/farmerdata.md",
+        "source_lines": [
+          17
+        ],
+        "scheme_ids": [
+          "scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392"
+        ],
+        "evidence_list": [
+          "Paddy Premium for the production of Certified class seeds Rs.2/- per Kg of seed"
+        ]
+      }
+    },
+    {
+      "node_id": "benefit-rs-2000-for-20-qtl-bin-and-rs-1000-for-10-qtl-bin-or-25-cost-of-bin-583811b518",
+      "node_type": "Benefit",
+      "name": "Rs.2000/- for 20 qtl bin and Rs.1000/- for 10 qtl. bin (or) 25% cost of bin",
+      "properties": {
+        "description": "Benefit or scheme component as written in the source table.",
+        "source": "data/farmerdata.md",
+        "source_lines": [
+          47
+        ],
+        "scheme_ids": [
+          "scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df"
+        ],
+        "evidence_list": [
+          "Rs.2000/- for 20 qtl bin and Rs.1000/- for 10 qtl. bin (or) 25% cost of bin"
+        ]
+      }
+    },
+    {
+      "node_id": "officer-agricultural-officer-at-the-block-level-c903904c95",
+      "node_type": "Officer",
+      "name": "Agricultural Officer at the Block Level",
+      "properties": {
+        "description": "Officer designation as written in the source table.",
+        "source": "data/farmerdata.md",
+        "source_lines": [
+          17,
+          28,
+          36,
+          45
+        ],
+        "scheme_ids": [
+          "scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392",
+          "scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8",
+          "scheme-tamil-nadu-iamwarm-76b6695e1d",
+          "scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df"
+        ],
+        "evidence_list": [
+          "Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level",
+          "Assistant seed officer /Deputy Agricultural Officer / Agricultural Officer at the Block Level"
+        ]
+      }
+    },
+    {
+      "node_id": "officer-agricultural-officer-at-the-block-level-the-assistant-director-of-agricu-fbcab7f7ca",
+      "node_type": "Officer",
+      "name": "Agricultural Officer at the Block Level The Assistant Director of Agriculture at the Block Level The Joint Director of Agriculture at the District Level",
+      "properties": {
+        "description": "Officer designation as written in the source table.",
+        "source": "data/farmerdata.md",
+        "source_lines": [
+          53
+        ],
+        "scheme_ids": [
+          "scheme-tamil-nadu-national-food-security-mission-rice-869a742290"
+        ],
+        "evidence_list": [
+          "Assistant Agricultural officer at the Village Level Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level The Assistant Director of Agriculture at the Block Level The Joint Director of Agriculture at the District Level"
+        ]
+      }
+    },
+    {
+      "node_id": "officer-assistant-agricultural-officer-at-the-village-level-d2d9cb9314",
+      "node_type": "Officer",
+      "name": "Assistant Agricultural officer at the Village Level",
+      "properties": {
+        "description": "Officer designation as written in the source table.",
+        "source": "data/farmerdata.md",
+        "source_lines": [
+          16,
+          27,
+          35,
+          44
+        ],
+        "scheme_ids": [
+          "scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392",
+          "scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8",
+          "scheme-tamil-nadu-iamwarm-76b6695e1d",
+          "scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df"
+        ],
+        "evidence_list": [
+          "Assistant Agricultural officer at the Village Level"
+        ]
+      }
+    },
+    {
+      "node_id": "officer-assistant-agricultural-officer-at-the-village-level-assistant-seed-offic-8178b7224f",
+      "node_type": "Officer",
+      "name": "Assistant Agricultural officer at the Village Level Assistant Seed Officer",
+      "properties": {
+        "description": "Officer designation as written in the source table.",
+        "source": "data/farmerdata.md",
+        "source_lines": [
+          53
+        ],
+        "scheme_ids": [
+          "scheme-tamil-nadu-national-food-security-mission-rice-869a742290"
+        ],
+        "evidence_list": [
+          "Assistant Agricultural officer at the Village Level Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level The Assistant Director of Agriculture at the Block Level The Joint Director of Agriculture at the District Level"
+        ]
+      }
+    },
+    {
+      "node_id": "officer-assistant-seed-officer-4aba4311d7",
+      "node_type": "Officer",
+      "name": "Assistant Seed Officer",
+      "properties": {
+        "description": "Officer designation as written in the source table.",
+        "source": "data/farmerdata.md",
+        "source_lines": [
+          17,
+          28,
+          36,
+          45
+        ],
+        "scheme_ids": [
+          "scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392",
+          "scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8",
+          "scheme-tamil-nadu-iamwarm-76b6695e1d",
+          "scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df"
+        ],
+        "evidence_list": [
+          "Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level",
+          "Assistant seed officer /Deputy Agricultural Officer / Agricultural Officer at the Block Level"
+        ]
+      }
+    },
+    {
+      "node_id": "officer-deputy-agricultural-officer-e266cf21b8",
+      "node_type": "Officer",
+      "name": "Deputy Agricultural Officer",
+      "properties": {
+        "description": "Officer designation as written in the source table.",
+        "source": "data/farmerdata.md",
+        "source_lines": [
+          17,
+          28,
+          36,
+          45,
+          53
+        ],
+        "scheme_ids": [
+          "scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392",
+          "scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8",
+          "scheme-tamil-nadu-iamwarm-76b6695e1d",
+          "scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df",
+          "scheme-tamil-nadu-national-food-security-mission-rice-869a742290"
+        ],
+        "evidence_list": [
+          "Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level",
+          "Assistant seed officer /Deputy Agricultural Officer / Agricultural Officer at the Block Level",
+          "Assistant Agricultural officer at the Village Level Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level The Assistant Director of Agriculture at the Block Level The Joint Director of Agriculture at the District Level"
+        ]
+      }
+    },
+    {
+      "node_id": "officer-the-assistant-director-of-agriculture-at-the-block-level-add8ce1a6f",
+      "node_type": "Officer",
+      "name": "The Assistant Director of Agriculture at the Block Level",
+      "properties": {
+        "description": "Officer designation as written in the source table.",
+        "source": "data/farmerdata.md",
+        "source_lines": [
+          18,
+          29,
+          37,
+          46
+        ],
+        "scheme_ids": [
+          "scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392",
+          "scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8",
+          "scheme-tamil-nadu-iamwarm-76b6695e1d",
+          "scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df"
+        ],
+        "evidence_list": [
+          "The Assistant Director of Agriculture at the Block Level",
+          "The Assistant Director of Agriculture at the Block Level. The Joint Director of Agriculture at the District Level"
+        ]
+      }
+    },
+    {
+      "node_id": "officer-the-joint-director-of-agriculture-at-the-district-level-5a860afe1f",
+      "node_type": "Officer",
+      "name": "The Joint Director of Agriculture at the District Level",
+      "properties": {
+        "description": "Officer designation as written in the source table.",
+        "source": "data/farmerdata.md",
+        "source_lines": [
+          19,
+          29,
+          38,
+          47
+        ],
+        "scheme_ids": [
+          "scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392",
+          "scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8",
+          "scheme-tamil-nadu-iamwarm-76b6695e1d",
+          "scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df"
+        ],
+        "evidence_list": [
+          "The Joint Director of Agriculture at the District Level",
+          "The Assistant Director of Agriculture at the Block Level. The Joint Director of Agriculture at the District Level"
+        ]
+      }
+    },
+    {
+      "node_id": "scheme-cereals-development-programme-paddy-cbd58c86ba",
+      "node_type": "Scheme",
+      "name": "Cereals Development Programme - Paddy",
+      "properties": {
+        "description": "Tamil Nadu agricultural scheme. Source heading: Cereals Development Programme - Paddy",
+        "source": "data/farmerdata.md",
+        "source_lines": [
+          23
+        ],
+        "scheme_ids": [
+          "scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8"
+        ],
+        "evidence_list": [
+          "Cereals Development Programme - Paddy"
+        ]
+      }
+    },
+    {
+      "node_id": "scheme-national-food-security-mission-rice-63727bc05d",
+      "node_type": "Scheme",
+      "name": "National Food Security Mission Rice",
+      "properties": {
+        "description": "Tamil Nadu agricultural scheme. Source heading: 5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:",
+        "source": "data/farmerdata.md",
+        "source_lines": [
+          49
+        ],
+        "scheme_ids": [
+          "scheme-tamil-nadu-national-food-security-mission-rice-869a742290"
+        ],
+        "evidence_list": [
+          "5. National food security mission rice operated in Nagapattinam,Pudukkottai, Ramnad, Sivaganga and Tiruvarur districts:"
+        ]
+      }
+    },
+    {
+      "node_id": "scheme-seed-multiplication-scheme-of-paddy-d9bd4220e1",
+      "node_type": "Scheme",
+      "name": "Seed Multiplication Scheme of Paddy",
+      "properties": {
+        "description": "Tamil Nadu agricultural scheme. Source heading: A. Seed Multiplication Scheme of Paddy",
+        "source": "data/farmerdata.md",
+        "source_lines": [
+          12
+        ],
+        "scheme_ids": [
+          "scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392"
+        ],
+        "evidence_list": [
+          "A. Seed Multiplication Scheme of Paddy"
+        ]
+      }
+    },
+    {
+      "node_id": "scheme-seed-village-scheme-1ac8f133eb",
+      "node_type": "Scheme",
+      "name": "Seed Village Scheme",
+      "properties": {
+        "description": "Tamil Nadu agricultural scheme. Source heading: 4. Seed Village Scheme",
+        "source": "data/farmerdata.md",
+        "source_lines": [
+          40
+        ],
+        "scheme_ids": [
+          "scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df"
+        ],
+        "evidence_list": [
+          "4. Seed Village Scheme"
+        ]
+      }
+    },
+    {
+      "node_id": "scheme-tamil-nadu-agricultural-modernization-and-water-bodies-restoration-manag-7126b7ddc9",
+      "node_type": "Scheme",
+      "name": "Tamil Nadu Agricultural Modernization and Water Bodies Restoration Management (IAMWARM)",
+      "properties": {
+        "description": "Tamil Nadu agricultural scheme. Source heading: 3. Tamil Nadu Agricultural Modernization and Water bodies Restoration Management (IAMWARM )",
+        "source": "data/farmerdata.md",
+        "source_lines": [
+          31
+        ],
+        "scheme_ids": [
+          "scheme-tamil-nadu-iamwarm-76b6695e1d"
+        ],
+        "evidence_list": [
+          "3. Tamil Nadu Agricultural Modernization and Water bodies Restoration Management (IAMWARM )"
+        ]
+      }
+    },
+    {
+      "node_id": "fact-scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392-16-in-o-ccb9f27ad8",
+      "node_type": "Fact",
+      "name": "Seed Multiplication Scheme of Paddy - source row 16",
+      "properties": {
+        "scheme_id": "scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392",
+        "scheme_name": "Seed Multiplication Scheme of Paddy",
+        "benefit_text": "In order to encourage the farmers and to offset the special efforts taken bythem incentive is provided for all the seeds produced by the farmers.",
+        "eligibility_text": "All farmers who produce and supply the seeds to the Department of Agriculture on Contract basis are eligible to enroll and register their seed farms under this programme.",
+        "officer_text": "Assistant Agricultural officer at the Village Level",
+        "officer_parsing_status": "linked_from_extracted_officer_names",
+        "source_file": "data/farmerdata.md",
+        "source_line": 16,
+        "source_evidence": "In order to encourage the farmers and to offset the special efforts taken bythem incentive is provided for all the seeds produced by the farmers. | All farmers who produce and supply the seeds to the Department of Agriculture on Contract basis are eligible to enroll and register their seed farms under this programme. | Assistant Agricultural officer at the Village Level",
+        "field_status": {
+          "benefit_present": true,
+          "eligibility_present": true,
+          "officer_present": true
+        }
+      }
+    },
+    {
+      "node_id": "eligibility-all-farmers-who-produce-and-supply-the-seeds-to-the-department-of-agricu-70469ce02a",
+      "node_type": "Eligibility",
+      "name": "All farmers who produce and supply the seeds to the Department of Agriculture on Contract basis are eligible to enroll and register their seed farms under this programme.",
+      "properties": {
+        "source_file": "data/farmerdata.md",
+        "source_lines": [
+          16
+        ],
+        "source_evidence": "All farmers who produce and supply the seeds to the Department of Agriculture on Contract basis are eligible to enroll and register their seed farms under this programme."
+      }
+    },
+    {
+      "node_id": "fact-scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392-17-padd-01a3120cbc",
+      "node_type": "Fact",
+      "name": "Seed Multiplication Scheme of Paddy - source row 17",
+      "properties": {
+        "scheme_id": "scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392",
+        "scheme_name": "Seed Multiplication Scheme of Paddy",
+        "benefit_text": "Paddy Premium for the production of Certified class seeds Rs.2/- per Kg of seed",
+        "eligibility_text": "Preference will be given to farm women groups, Farmers Interest Groups.",
+        "officer_text": "Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level",
+        "officer_parsing_status": "linked_from_extracted_officer_names",
+        "source_file": "data/farmerdata.md",
+        "source_line": 17,
+        "source_evidence": "Paddy Premium for the production of Certified class seeds Rs.2/- per Kg of seed | Preference will be given to farm women groups, Farmers Interest Groups. | Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level",
+        "field_status": {
+          "benefit_present": true,
+          "eligibility_present": true,
+          "officer_present": true
+        }
+      }
+    },
+    {
+      "node_id": "eligibility-preference-will-be-given-to-farm-women-groups-farmers-interest-groups-ec02f6f03c",
+      "node_type": "Eligibility",
+      "name": "Preference will be given to farm women groups, Farmers Interest Groups.",
+      "properties": {
+        "source_file": "data/farmerdata.md",
+        "source_lines": [
+          17
+        ],
+        "source_evidence": "Preference will be given to farm women groups, Farmers Interest Groups."
+      }
+    },
+    {
+      "node_id": "fact-scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392-18-the--a1603e2b06",
+      "node_type": "Fact",
+      "name": "Seed Multiplication Scheme of Paddy - source row 18",
+      "properties": {
+        "scheme_id": "scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392",
+        "scheme_name": "Seed Multiplication Scheme of Paddy",
+        "benefit_text": "",
+        "eligibility_text": "The required source seed will be supplied by the Department of Agriculture through the Agricultural Extension Centres on payment.",
+        "officer_text": "The Assistant Director of Agriculture at the Block Level",
+        "officer_parsing_status": "linked_from_extracted_officer_names",
+        "source_file": "data/farmerdata.md",
+        "source_line": 18,
+        "source_evidence": " | The required source seed will be supplied by the Department of Agriculture through the Agricultural Extension Centres on payment. | The Assistant Director of Agriculture at the Block Level",
+        "field_status": {
+          "benefit_present": false,
+          "eligibility_present": true,
+          "officer_present": true
+        }
+      }
+    },
+    {
+      "node_id": "eligibility-the-required-source-seed-will-be-supplied-by-the-department-of-agricultu-f0783e81c6",
+      "node_type": "Eligibility",
+      "name": "The required source seed will be supplied by the Department of Agriculture through the Agricultural Extension Centres on payment.",
+      "properties": {
+        "source_file": "data/farmerdata.md",
+        "source_lines": [
+          18
+        ],
+        "source_evidence": "The required source seed will be supplied by the Department of Agriculture through the Agricultural Extension Centres on payment."
+      }
+    },
+    {
+      "node_id": "fact-scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392-19-the--19da96daf8",
+      "node_type": "Fact",
+      "name": "Seed Multiplication Scheme of Paddy - source row 19",
+      "properties": {
+        "scheme_id": "scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392",
+        "scheme_name": "Seed Multiplication Scheme of Paddy",
+        "benefit_text": "",
+        "eligibility_text": "The farmers should follow the guidelines given by the field level functionaries / Seed Certification officers to maintain the Quality.",
+        "officer_text": "The Joint Director of Agriculture at the District Level",
+        "officer_parsing_status": "linked_from_extracted_officer_names",
+        "source_file": "data/farmerdata.md",
+        "source_line": 19,
+        "source_evidence": " | The farmers should follow the guidelines given by the field level functionaries / Seed Certification officers to maintain the Quality. | The Joint Director of Agriculture at the District Level",
+        "field_status": {
+          "benefit_present": false,
+          "eligibility_present": true,
+          "officer_present": true
+        }
+      }
+    },
+    {
+      "node_id": "eligibility-the-farmers-should-follow-the-guidelines-given-by-the-field-level-functi-9e932fce8d",
+      "node_type": "Eligibility",
+      "name": "The farmers should follow the guidelines given by the field level functionaries / Seed Certification officers to maintain the Quality.",
+      "properties": {
+        "source_file": "data/farmerdata.md",
+        "source_lines": [
+          19
+        ],
+        "source_evidence": "The farmers should follow the guidelines given by the field level functionaries / Seed Certification officers to maintain the Quality."
+      }
+    },
+    {
+      "node_id": "fact-scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8-27-a-qu-dce0980cb9",
+      "node_type": "Fact",
+      "name": "Cereals Development Programme - Paddy - source row 27",
+      "properties": {
+        "scheme_id": "scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8",
+        "scheme_name": "Cereals Development Programme - Paddy",
+        "benefit_text": "a.Quality seed Distribution through seed village concept: A subsidy of Rs.5 per kg of paddy seeds will be allowed in the sale price at the time of purchase at the Agricultural Extension Centers or 50% cost whichever is less",
+        "eligibility_text": "All farmers are eligible to avail the subsidy under this scheme. Preference will be given to Small/Marginal women farmers and 30% flow will be assured to SC/ST",
+        "officer_text": "Assistant Agricultural officer at the Village Level",
+        "officer_parsing_status": "linked_from_extracted_officer_names",
+        "source_file": "data/farmerdata.md",
+        "source_line": 27,
+        "source_evidence": "a.Quality seed Distribution through seed village concept: A subsidy of Rs.5 per kg of paddy seeds will be allowed in the sale price at the time of purchase at the Agricultural Extension Centers or 50% cost whichever is less | All farmers are eligible to avail the subsidy under this scheme. Preference will be given to Small/Marginal women farmers and 30% flow will be assured to SC/ST | Assistant Agricultural officer at the Village Level",
+        "field_status": {
+          "benefit_present": true,
+          "eligibility_present": true,
+          "officer_present": true
+        }
+      }
+    },
+    {
+      "node_id": "eligibility-all-farmers-are-eligible-to-avail-the-subsidy-under-this-scheme-preferen-14b59bdf04",
+      "node_type": "Eligibility",
+      "name": "All farmers are eligible to avail the subsidy under this scheme. Preference will be given to Small/Marginal women farmers and 30% flow will be assured to SC/ST",
+      "properties": {
+        "source_file": "data/farmerdata.md",
+        "source_lines": [
+          27
+        ],
+        "source_evidence": "All farmers are eligible to avail the subsidy under this scheme. Preference will be given to Small/Marginal women farmers and 30% flow will be assured to SC/ST"
+      }
+    },
+    {
+      "node_id": "fact-scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8-28-b-de-81149b3ccf",
+      "node_type": "Fact",
+      "name": "Cereals Development Programme - Paddy - source row 28",
+      "properties": {
+        "scheme_id": "scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8",
+        "scheme_name": "Cereals Development Programme - Paddy",
+        "benefit_text": "b. Demonstrations on System of Rice Intensification: Assistance for improved seed, Conoweeder, Marker, Bio fertilizers and Micro Nutrient Mixture - Subsidy of Rs 3000 per demonstration of 0.4 Ha each.",
+        "eligibility_text": "This Scheme is in operation in all the districts of the state except Chennai, The Nilgiris and NFSM rice implementing districts of Nagapattinam, Tiruvarur, Sivagangai, Ramanathapuram and Pudukkottai.",
+        "officer_text": "Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level",
+        "officer_parsing_status": "linked_from_extracted_officer_names",
+        "source_file": "data/farmerdata.md",
+        "source_line": 28,
+        "source_evidence": "b. Demonstrations on System of Rice Intensification: Assistance for improved seed, Conoweeder, Marker, Bio fertilizers and Micro Nutrient Mixture - Subsidy of Rs 3000 per demonstration of 0.4 Ha each. | This Scheme is in operation in all the districts of the state except Chennai, The Nilgiris and NFSM rice implementing districts of Nagapattinam, Tiruvarur, Sivagangai, Ramanathapuram and Pudukkottai. | Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level",
+        "field_status": {
+          "benefit_present": true,
+          "eligibility_present": true,
+          "officer_present": true
+        }
+      }
+    },
+    {
+      "node_id": "eligibility-this-scheme-is-in-operation-in-all-the-districts-of-the-state-except-che-4587b61796",
+      "node_type": "Eligibility",
+      "name": "This Scheme is in operation in all the districts of the state except Chennai, The Nilgiris and NFSM rice implementing districts of Nagapattinam, Tiruvarur, Sivagangai, Ramanathapuram and Pudukkottai.",
+      "properties": {
+        "source_file": "data/farmerdata.md",
+        "source_lines": [
+          28
+        ],
+        "source_evidence": "This Scheme is in operation in all the districts of the state except Chennai, The Nilgiris and NFSM rice implementing districts of Nagapattinam, Tiruvarur, Sivagangai, Ramanathapuram and Pudukkottai."
+      }
+    },
+    {
+      "node_id": "fact-scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8-29-c-in-5f936b6943",
+      "node_type": "Fact",
+      "name": "Cereals Development Programme - Paddy - source row 29",
+      "properties": {
+        "scheme_id": "scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8",
+        "scheme_name": "Cereals Development Programme - Paddy",
+        "benefit_text": "c. Integrated Pest Management Demonstration cum Training @30 farmers per training (Farmers Field School) - A lumpsum provision of Rs.17,000 includes Honororium, Training material and conduct of field days",
+        "eligibility_text": "",
+        "officer_text": "The Assistant Director of Agriculture at the Block Level. The Joint Director of Agriculture at the District Level",
+        "officer_parsing_status": "linked_from_extracted_officer_names",
+        "source_file": "data/farmerdata.md",
+        "source_line": 29,
+        "source_evidence": "c. Integrated Pest Management Demonstration cum Training @30 farmers per training (Farmers Field School) - A lumpsum provision of Rs.17,000 includes Honororium, Training material and conduct of field days |  | The Assistant Director of Agriculture at the Block Level. The Joint Director of Agriculture at the District Level",
+        "field_status": {
+          "benefit_present": true,
+          "eligibility_present": false,
+          "officer_present": true
+        }
+      }
+    },
+    {
+      "node_id": "fact-scheme-tamil-nadu-iamwarm-76b6695e1d-35-a-demonstrations-paddy-sri-1-ha--1908fb24c4",
+      "node_type": "Fact",
+      "name": "Tamil Nadu Agricultural Modernization and Water Bodies Restoration Management (IAMWARM) - source row 35",
+      "properties": {
+        "scheme_id": "scheme-tamil-nadu-iamwarm-76b6695e1d",
+        "scheme_name": "Tamil Nadu Agricultural Modernization and Water Bodies Restoration Management (IAMWARM)",
+        "benefit_text": "a.Demonstrations Paddy SRI (1 ha ) 100% subsidy (or) Rs.6,000/-",
+        "eligibility_text": "All farmers through Water Users’ Association in the respective phase I (2007-08), Phase II (2008-09), Phase III (2009-10) are benefited under this scheme.",
+        "officer_text": "Assistant Agricultural officer at the Village Level",
+        "officer_parsing_status": "linked_from_extracted_officer_names",
+        "source_file": "data/farmerdata.md",
+        "source_line": 35,
+        "source_evidence": "a.Demonstrations Paddy SRI (1 ha ) 100% subsidy (or) Rs.6,000/- | All farmers through Water Users’ Association in the respective phase I (2007-08), Phase II (2008-09), Phase III (2009-10) are benefited under this scheme. | Assistant Agricultural officer at the Village Level",
+        "field_status": {
+          "benefit_present": true,
+          "eligibility_present": true,
+          "officer_present": true
+        }
+      }
+    },
+    {
+      "node_id": "eligibility-all-farmers-through-water-users-association-in-the-respective-phase-i-20-a06b82fd14",
+      "node_type": "Eligibility",
+      "name": "All farmers through Water Users’ Association in the respective phase I (2007-08), Phase II (2008-09), Phase III (2009-10) are benefited under this scheme.",
+      "properties": {
+        "source_file": "data/farmerdata.md",
+        "source_lines": [
+          35
+        ],
+        "source_evidence": "All farmers through Water Users’ Association in the respective phase I (2007-08), Phase II (2008-09), Phase III (2009-10) are benefited under this scheme."
+      }
+    },
+    {
+      "node_id": "fact-scheme-tamil-nadu-iamwarm-76b6695e1d-36-assistant-seed-officer-deputy-ag-10042ad22c",
+      "node_type": "Fact",
+      "name": "Tamil Nadu Agricultural Modernization and Water Bodies Restoration Management (IAMWARM) - source row 36",
+      "properties": {
+        "scheme_id": "scheme-tamil-nadu-iamwarm-76b6695e1d",
+        "scheme_name": "Tamil Nadu Agricultural Modernization and Water Bodies Restoration Management (IAMWARM)",
+        "benefit_text": "",
+        "eligibility_text": "",
+        "officer_text": "Assistant seed officer /Deputy Agricultural Officer / Agricultural Officer at the Block Level",
+        "officer_parsing_status": "linked_from_extracted_officer_names",
+        "source_file": "data/farmerdata.md",
+        "source_line": 36,
+        "source_evidence": " |  | Assistant seed officer /Deputy Agricultural Officer / Agricultural Officer at the Block Level",
+        "field_status": {
+          "benefit_present": false,
+          "eligibility_present": false,
+          "officer_present": true
+        }
+      }
+    },
+    {
+      "node_id": "fact-scheme-tamil-nadu-iamwarm-76b6695e1d-37-the-assistant-director-of-agricu-1eec5de665",
+      "node_type": "Fact",
+      "name": "Tamil Nadu Agricultural Modernization and Water Bodies Restoration Management (IAMWARM) - source row 37",
+      "properties": {
+        "scheme_id": "scheme-tamil-nadu-iamwarm-76b6695e1d",
+        "scheme_name": "Tamil Nadu Agricultural Modernization and Water Bodies Restoration Management (IAMWARM)",
+        "benefit_text": "",
+        "eligibility_text": "",
+        "officer_text": "The Assistant Director of Agriculture at the Block Level",
+        "officer_parsing_status": "linked_from_extracted_officer_names",
+        "source_file": "data/farmerdata.md",
+        "source_line": 37,
+        "source_evidence": " |  | The Assistant Director of Agriculture at the Block Level",
+        "field_status": {
+          "benefit_present": false,
+          "eligibility_present": false,
+          "officer_present": true
+        }
+      }
+    },
+    {
+      "node_id": "fact-scheme-tamil-nadu-iamwarm-76b6695e1d-38-the-joint-director-of-agricultur-d264494896",
+      "node_type": "Fact",
+      "name": "Tamil Nadu Agricultural Modernization and Water Bodies Restoration Management (IAMWARM) - source row 38",
+      "properties": {
+        "scheme_id": "scheme-tamil-nadu-iamwarm-76b6695e1d",
+        "scheme_name": "Tamil Nadu Agricultural Modernization and Water Bodies Restoration Management (IAMWARM)",
+        "benefit_text": "",
+        "eligibility_text": "",
+        "officer_text": "The Joint Director of Agriculture at the District Level",
+        "officer_parsing_status": "linked_from_extracted_officer_names",
+        "source_file": "data/farmerdata.md",
+        "source_line": 38,
+        "source_evidence": " |  | The Joint Director of Agriculture at the District Level",
+        "field_status": {
+          "benefit_present": false,
+          "eligibility_present": false,
+          "officer_present": true
+        }
+      }
+    },
+    {
+      "node_id": "fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-44-a-distribution-of-fo-83fa0e6e10",
+      "node_type": "Fact",
+      "name": "Seed Village Scheme - source row 44",
+      "properties": {
+        "scheme_id": "scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df",
+        "scheme_name": "Seed Village Scheme",
+        "benefit_text": "a.Distribution of Foundation / Certifiedseeds of Paddy at 50% cost for the production of quality seeds by farmers",
+        "eligibility_text": "All the farmers in the State who are willing to produce quality seeds from their lands for their own use and for distribution to other farmers.",
+        "officer_text": "Assistant Agricultural officer at the Village Level",
+        "officer_parsing_status": "linked_from_extracted_officer_names",
+        "source_file": "data/farmerdata.md",
+        "source_line": 44,
+        "source_evidence": "a.Distribution of Foundation / Certifiedseeds of Paddy at 50% cost for the production of quality seeds by farmers | All the farmers in the State who are willing to produce quality seeds from their lands for their own use and for distribution to other farmers. | Assistant Agricultural officer at the Village Level",
+        "field_status": {
+          "benefit_present": true,
+          "eligibility_present": true,
+          "officer_present": true
+        }
+      }
+    },
+    {
+      "node_id": "eligibility-all-the-farmers-in-the-state-who-are-willing-to-produce-quality-seeds-fr-08e8ce88d0",
+      "node_type": "Eligibility",
+      "name": "All the farmers in the State who are willing to produce quality seeds from their lands for their own use and for distribution to other farmers.",
+      "properties": {
+        "source_file": "data/farmerdata.md",
+        "source_lines": [
+          44
+        ],
+        "source_evidence": "All the farmers in the State who are willing to produce quality seeds from their lands for their own use and for distribution to other farmers."
+      }
+    },
+    {
+      "node_id": "fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-45-b-three-days-trainin-56b7f23485",
+      "node_type": "Fact",
+      "name": "Seed Village Scheme - source row 45",
+      "properties": {
+        "scheme_id": "scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df",
+        "scheme_name": "Seed Village Scheme",
+        "benefit_text": "b.Three Days Training on seed production technology in three important phases of the crops to farmers who receive seeds from the department @ 50% cost for production of quality Seeds. 50 farmers per training totally 8000 training per year.",
+        "eligibility_text": "",
+        "officer_text": "Assistant seed officer /Deputy Agricultural Officer / Agricultural Officer at the Block Level",
+        "officer_parsing_status": "linked_from_extracted_officer_names",
+        "source_file": "data/farmerdata.md",
+        "source_line": 45,
+        "source_evidence": "b.Three Days Training on seed production technology in three important phases of the crops to farmers who receive seeds from the department @ 50% cost for production of quality Seeds. 50 farmers per training totally 8000 training per year. |  | Assistant seed officer /Deputy Agricultural Officer / Agricultural Officer at the Block Level",
+        "field_status": {
+          "benefit_present": true,
+          "eligibility_present": false,
+          "officer_present": true
+        }
+      }
+    },
+    {
+      "node_id": "fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-46-c-supply-of-storage--0e8c9ef7ce",
+      "node_type": "Fact",
+      "name": "Seed Village Scheme - source row 46",
+      "properties": {
+        "scheme_id": "scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df",
+        "scheme_name": "Seed Village Scheme",
+        "benefit_text": "c. Supply of Storage Bin to the farmers. Rs.3000/- for 20 qtl bin and Rs.1500/- for 10 qtl. bin (or) 33% cost of bin",
+        "eligibility_text": "",
+        "officer_text": "The Assistant Director of Agriculture at the Block Level",
+        "officer_parsing_status": "linked_from_extracted_officer_names",
+        "source_file": "data/farmerdata.md",
+        "source_line": 46,
+        "source_evidence": "c. Supply of Storage Bin to the farmers. Rs.3000/- for 20 qtl bin and Rs.1500/- for 10 qtl. bin (or) 33% cost of bin |  | The Assistant Director of Agriculture at the Block Level",
+        "field_status": {
+          "benefit_present": true,
+          "eligibility_present": false,
+          "officer_present": true
+        }
+      }
+    },
+    {
+      "node_id": "fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-47-rs-2000-for-20-qtl-b-f5757a4a03",
+      "node_type": "Fact",
+      "name": "Seed Village Scheme - source row 47",
+      "properties": {
+        "scheme_id": "scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df",
+        "scheme_name": "Seed Village Scheme",
+        "benefit_text": "Rs.2000/- for 20 qtl bin and Rs.1000/- for 10 qtl. bin (or) 25% cost of bin",
+        "eligibility_text": "",
+        "officer_text": "The Joint Director of Agriculture at the District Level",
+        "officer_parsing_status": "linked_from_extracted_officer_names",
+        "source_file": "data/farmerdata.md",
+        "source_line": 47,
+        "source_evidence": "Rs.2000/- for 20 qtl bin and Rs.1000/- for 10 qtl. bin (or) 25% cost of bin |  | The Joint Director of Agriculture at the District Level",
+        "field_status": {
+          "benefit_present": true,
+          "eligibility_present": false,
+          "officer_present": true
+        }
+      }
+    },
+    {
+      "node_id": "fact-scheme-tamil-nadu-national-food-security-mission-rice-869a742290-53-inpu-5e62b96b2f",
+      "node_type": "Fact",
+      "name": "National Food Security Mission Rice - source row 53",
+      "properties": {
+        "scheme_id": "scheme-tamil-nadu-national-food-security-mission-rice-869a742290",
+        "scheme_name": "National Food Security Mission Rice",
+        "benefit_text": "Inputs for the Demonstration on improved package of practice @ Rs.2500/- Demo of 0.4 ha or 50% cost whichever is less Inputs for the Demonstration on SRI @ Rs.3000/- Demo of 0.4 ha or 50% cost whichever is less Inputs for the Demonstration on Hybrid rice technology @ Rs.3000/- demo of 0.4 ha or 50% cost whichever is less Production incentive Hybrid rice seeds @ Rs.1000/-qtl Distribution subsidy of Hybrid rice seeds @ Rs.2000/-qtl or 50% cost whichever is less Incentives for Micro Nutrients @ Rs.500/-ha or 50% cost whichever is less Incentives for Conoweeder and otherFarm Implements @ Rs.3000/- implement per farmer or 50% cost whichever is less Plant Protection Chemicals and Bio-Pesticides @ of 50% subsidy or Rs.500/- ha whichever is less. Distribution of Transplanter at Rs.70,000/-(or) 50% cost whichever is less",
+        "eligibility_text": "All farmers in the National Food Security Mission Rice districts. 33% of the allocation to SF / MF / Women farmers. 16% of the total allocation to SC farmers and 8% to ST farmers. Assistance limited to five hectare per farmer. All farmers in the National Food Security Mission Rice districts. 33% of the allocation to SF / MF / Women farmers. 16% of the total allocation to SC farmers and 8% to ST farmers. Assistance limited to five hectare per farmer.",
+        "officer_text": "Assistant Agricultural officer at the Village Level Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level The Assistant Director of Agriculture at the Block Level The Joint Director of Agriculture at the District Level",
+        "officer_parsing_status": "unparsed_concatenated_source_cell",
+        "source_file": "data/farmerdata.md",
+        "source_line": 53,
+        "source_evidence": "Inputs for the Demonstration on improved package of practice @ Rs.2500/- Demo of 0.4 ha or 50% cost whichever is less Inputs for the Demonstration on SRI @ Rs.3000/- Demo of 0.4 ha or 50% cost whichever is less Inputs for the Demonstration on Hybrid rice technology @ Rs.3000/- demo of 0.4 ha or 50% cost whichever is less Production incentive Hybrid rice seeds @ Rs.1000/-qtl Distribution subsidy of Hybrid rice seeds @ Rs.2000/-qtl or 50% cost whichever is less Incentives for Micro Nutrients @ Rs.500/-ha or 50% cost whichever is less Incentives for Conoweeder and otherFarm Implements @ Rs.3000/- implement per farmer or 50% cost whichever is less Plant Protection Chemicals and Bio-Pesticides @ of 50% subsidy or Rs.500/- ha whichever is less. Distribution of Transplanter at Rs.70,000/-(or) 50% cost whichever is less | All farmers in the National Food Security Mission Rice districts. 33% of the allocation to SF / MF / Women farmers. 16% of the total allocation to SC farmers and 8% to ST farmers. Assistance limited to five hectare per farmer. All farmers in the National Food Security Mission Rice districts. 33% of the allocation to SF / MF / Women farmers. 16% of the total allocation to SC farmers and 8% to ST farmers. Assistance limited to five hectare per farmer. | Assistant Agricultural officer at the Village Level Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level The Assistant Director of Agriculture at the Block Level The Joint Director of Agriculture at the District Level",
+        "field_status": {
+          "benefit_present": true,
+          "eligibility_present": true,
+          "officer_present": true
+        }
+      }
+    },
+    {
+      "node_id": "eligibility-all-farmers-in-the-national-food-security-mission-rice-districts-33-of-t-d2a9b26541",
+      "node_type": "Eligibility",
+      "name": "All farmers in the National Food Security Mission Rice districts. 33% of the allocation to SF / MF / Women farmers. 16% of the total allocation to SC farmers and 8% to ST farmers. Assistance limited to five hectare per farmer. All farmers in the National Food Security Mission Rice districts. 33% of the allocation to SF / MF / Women farmers. 16% of the total allocation to SC farmers and 8% to ST farmers. Assistance limited to five hectare per farmer.",
+      "properties": {
+        "source_file": "data/farmerdata.md",
+        "source_lines": [
+          53
+        ],
+        "source_evidence": "All farmers in the National Food Security Mission Rice districts. 33% of the allocation to SF / MF / Women farmers. 16% of the total allocation to SC farmers and 8% to ST farmers. Assistance limited to five hectare per farmer. All farmers in the National Food Security Mission Rice districts. 33% of the allocation to SF / MF / Women farmers. 16% of the total allocation to SC farmers and 8% to ST farmers. Assistance limited to five hectare per farmer."
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_id": "rel-has-fact-scheme-seed-multiplication-scheme-of-paddy-d9bd4220e1-fact-sche-c5e94233e4",
+      "relationship_type": "HAS_FACT",
+      "source_id": "scheme-seed-multiplication-scheme-of-paddy-d9bd4220e1",
+      "target_id": "fact-scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392-16-in-o-ccb9f27ad8",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392-16-in-o-ccb9f27ad8",
+        "source_file": "data/farmerdata.md",
+        "source_line": 16,
+        "source_evidence": "In order to encourage the farmers and to offset the special efforts taken bythem incentive is provided for all the seeds produced by the farmers. | All farmers who produce and supply the seeds to the Department of Agriculture on Contract basis are eligible to enroll and register their seed farms under this programme. | Assistant Agricultural officer at the Village Level"
+      }
+    },
+    {
+      "relationship_id": "rel-has-benefit-fact-scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c-79b629f250",
+      "relationship_type": "HAS_BENEFIT",
+      "source_id": "fact-scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392-16-in-o-ccb9f27ad8",
+      "target_id": "benefit-in-order-to-encourage-the-farmers-and-to-offset-the-special-efforts-take-6d46d72156",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392-16-in-o-ccb9f27ad8",
+        "source_file": "data/farmerdata.md",
+        "source_line": 16,
+        "source_evidence": "In order to encourage the farmers and to offset the special efforts taken bythem incentive is provided for all the seeds produced by the farmers. | All farmers who produce and supply the seeds to the Department of Agriculture on Contract basis are eligible to enroll and register their seed farms under this programme. | Assistant Agricultural officer at the Village Level"
+      }
+    },
+    {
+      "relationship_id": "rel-has-eligibility-fact-scheme-tamil-nadu-seed-multiplication-scheme-of-pad-71878d067d",
+      "relationship_type": "HAS_ELIGIBILITY",
+      "source_id": "fact-scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392-16-in-o-ccb9f27ad8",
+      "target_id": "eligibility-all-farmers-who-produce-and-supply-the-seeds-to-the-department-of-agricu-70469ce02a",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392-16-in-o-ccb9f27ad8",
+        "source_file": "data/farmerdata.md",
+        "source_line": 16,
+        "source_evidence": "In order to encourage the farmers and to offset the special efforts taken bythem incentive is provided for all the seeds produced by the farmers. | All farmers who produce and supply the seeds to the Department of Agriculture on Contract basis are eligible to enroll and register their seed farms under this programme. | Assistant Agricultural officer at the Village Level"
+      }
+    },
+    {
+      "relationship_id": "rel-contacts-officer-fact-scheme-tamil-nadu-seed-multiplication-scheme-of-pa-de11dcacb2",
+      "relationship_type": "CONTACTS_OFFICER",
+      "source_id": "fact-scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392-16-in-o-ccb9f27ad8",
+      "target_id": "officer-assistant-agricultural-officer-at-the-village-level-d2d9cb9314",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392-16-in-o-ccb9f27ad8",
+        "source_file": "data/farmerdata.md",
+        "source_line": 16,
+        "source_evidence": "In order to encourage the farmers and to offset the special efforts taken bythem incentive is provided for all the seeds produced by the farmers. | All farmers who produce and supply the seeds to the Department of Agriculture on Contract basis are eligible to enroll and register their seed farms under this programme. | Assistant Agricultural officer at the Village Level"
+      }
+    },
+    {
+      "relationship_id": "rel-has-fact-scheme-seed-multiplication-scheme-of-paddy-d9bd4220e1-fact-sche-a2218fa994",
+      "relationship_type": "HAS_FACT",
+      "source_id": "scheme-seed-multiplication-scheme-of-paddy-d9bd4220e1",
+      "target_id": "fact-scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392-17-padd-01a3120cbc",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392-17-padd-01a3120cbc",
+        "source_file": "data/farmerdata.md",
+        "source_line": 17,
+        "source_evidence": "Paddy Premium for the production of Certified class seeds Rs.2/- per Kg of seed | Preference will be given to farm women groups, Farmers Interest Groups. | Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level"
+      }
+    },
+    {
+      "relationship_id": "rel-has-benefit-fact-scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c-763ff83d47",
+      "relationship_type": "HAS_BENEFIT",
+      "source_id": "fact-scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392-17-padd-01a3120cbc",
+      "target_id": "benefit-paddy-premium-for-the-production-of-certified-class-seeds-rs-2-per-kg-of-542aebbfbb",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392-17-padd-01a3120cbc",
+        "source_file": "data/farmerdata.md",
+        "source_line": 17,
+        "source_evidence": "Paddy Premium for the production of Certified class seeds Rs.2/- per Kg of seed | Preference will be given to farm women groups, Farmers Interest Groups. | Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level"
+      }
+    },
+    {
+      "relationship_id": "rel-has-eligibility-fact-scheme-tamil-nadu-seed-multiplication-scheme-of-pad-4b6f354ba3",
+      "relationship_type": "HAS_ELIGIBILITY",
+      "source_id": "fact-scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392-17-padd-01a3120cbc",
+      "target_id": "eligibility-preference-will-be-given-to-farm-women-groups-farmers-interest-groups-ec02f6f03c",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392-17-padd-01a3120cbc",
+        "source_file": "data/farmerdata.md",
+        "source_line": 17,
+        "source_evidence": "Paddy Premium for the production of Certified class seeds Rs.2/- per Kg of seed | Preference will be given to farm women groups, Farmers Interest Groups. | Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level"
+      }
+    },
+    {
+      "relationship_id": "rel-contacts-officer-fact-scheme-tamil-nadu-seed-multiplication-scheme-of-pa-ffcd7e122a",
+      "relationship_type": "CONTACTS_OFFICER",
+      "source_id": "fact-scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392-17-padd-01a3120cbc",
+      "target_id": "officer-assistant-seed-officer-4aba4311d7",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392-17-padd-01a3120cbc",
+        "source_file": "data/farmerdata.md",
+        "source_line": 17,
+        "source_evidence": "Paddy Premium for the production of Certified class seeds Rs.2/- per Kg of seed | Preference will be given to farm women groups, Farmers Interest Groups. | Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level"
+      }
+    },
+    {
+      "relationship_id": "rel-contacts-officer-fact-scheme-tamil-nadu-seed-multiplication-scheme-of-pa-92055994e7",
+      "relationship_type": "CONTACTS_OFFICER",
+      "source_id": "fact-scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392-17-padd-01a3120cbc",
+      "target_id": "officer-deputy-agricultural-officer-e266cf21b8",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392-17-padd-01a3120cbc",
+        "source_file": "data/farmerdata.md",
+        "source_line": 17,
+        "source_evidence": "Paddy Premium for the production of Certified class seeds Rs.2/- per Kg of seed | Preference will be given to farm women groups, Farmers Interest Groups. | Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level"
+      }
+    },
+    {
+      "relationship_id": "rel-contacts-officer-fact-scheme-tamil-nadu-seed-multiplication-scheme-of-pa-5a334cd03e",
+      "relationship_type": "CONTACTS_OFFICER",
+      "source_id": "fact-scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392-17-padd-01a3120cbc",
+      "target_id": "officer-agricultural-officer-at-the-block-level-c903904c95",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392-17-padd-01a3120cbc",
+        "source_file": "data/farmerdata.md",
+        "source_line": 17,
+        "source_evidence": "Paddy Premium for the production of Certified class seeds Rs.2/- per Kg of seed | Preference will be given to farm women groups, Farmers Interest Groups. | Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level"
+      }
+    },
+    {
+      "relationship_id": "rel-has-fact-scheme-seed-multiplication-scheme-of-paddy-d9bd4220e1-fact-sche-283db1c851",
+      "relationship_type": "HAS_FACT",
+      "source_id": "scheme-seed-multiplication-scheme-of-paddy-d9bd4220e1",
+      "target_id": "fact-scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392-18-the--a1603e2b06",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392-18-the--a1603e2b06",
+        "source_file": "data/farmerdata.md",
+        "source_line": 18,
+        "source_evidence": " | The required source seed will be supplied by the Department of Agriculture through the Agricultural Extension Centres on payment. | The Assistant Director of Agriculture at the Block Level"
+      }
+    },
+    {
+      "relationship_id": "rel-has-eligibility-fact-scheme-tamil-nadu-seed-multiplication-scheme-of-pad-f6b3c391c9",
+      "relationship_type": "HAS_ELIGIBILITY",
+      "source_id": "fact-scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392-18-the--a1603e2b06",
+      "target_id": "eligibility-the-required-source-seed-will-be-supplied-by-the-department-of-agricultu-f0783e81c6",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392-18-the--a1603e2b06",
+        "source_file": "data/farmerdata.md",
+        "source_line": 18,
+        "source_evidence": " | The required source seed will be supplied by the Department of Agriculture through the Agricultural Extension Centres on payment. | The Assistant Director of Agriculture at the Block Level"
+      }
+    },
+    {
+      "relationship_id": "rel-contacts-officer-fact-scheme-tamil-nadu-seed-multiplication-scheme-of-pa-35cc70b925",
+      "relationship_type": "CONTACTS_OFFICER",
+      "source_id": "fact-scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392-18-the--a1603e2b06",
+      "target_id": "officer-the-assistant-director-of-agriculture-at-the-block-level-add8ce1a6f",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392-18-the--a1603e2b06",
+        "source_file": "data/farmerdata.md",
+        "source_line": 18,
+        "source_evidence": " | The required source seed will be supplied by the Department of Agriculture through the Agricultural Extension Centres on payment. | The Assistant Director of Agriculture at the Block Level"
+      }
+    },
+    {
+      "relationship_id": "rel-has-fact-scheme-seed-multiplication-scheme-of-paddy-d9bd4220e1-fact-sche-7322b62d3c",
+      "relationship_type": "HAS_FACT",
+      "source_id": "scheme-seed-multiplication-scheme-of-paddy-d9bd4220e1",
+      "target_id": "fact-scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392-19-the--19da96daf8",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392-19-the--19da96daf8",
+        "source_file": "data/farmerdata.md",
+        "source_line": 19,
+        "source_evidence": " | The farmers should follow the guidelines given by the field level functionaries / Seed Certification officers to maintain the Quality. | The Joint Director of Agriculture at the District Level"
+      }
+    },
+    {
+      "relationship_id": "rel-has-eligibility-fact-scheme-tamil-nadu-seed-multiplication-scheme-of-pad-e8ab6602ba",
+      "relationship_type": "HAS_ELIGIBILITY",
+      "source_id": "fact-scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392-19-the--19da96daf8",
+      "target_id": "eligibility-the-farmers-should-follow-the-guidelines-given-by-the-field-level-functi-9e932fce8d",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392-19-the--19da96daf8",
+        "source_file": "data/farmerdata.md",
+        "source_line": 19,
+        "source_evidence": " | The farmers should follow the guidelines given by the field level functionaries / Seed Certification officers to maintain the Quality. | The Joint Director of Agriculture at the District Level"
+      }
+    },
+    {
+      "relationship_id": "rel-contacts-officer-fact-scheme-tamil-nadu-seed-multiplication-scheme-of-pa-ffa82f9a40",
+      "relationship_type": "CONTACTS_OFFICER",
+      "source_id": "fact-scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392-19-the--19da96daf8",
+      "target_id": "officer-the-joint-director-of-agriculture-at-the-district-level-5a860afe1f",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-seed-multiplication-scheme-of-paddy-c194131392-19-the--19da96daf8",
+        "source_file": "data/farmerdata.md",
+        "source_line": 19,
+        "source_evidence": " | The farmers should follow the guidelines given by the field level functionaries / Seed Certification officers to maintain the Quality. | The Joint Director of Agriculture at the District Level"
+      }
+    },
+    {
+      "relationship_id": "rel-has-fact-scheme-cereals-development-programme-paddy-cbd58c86ba-fact-sche-c20ac00ad1",
+      "relationship_type": "HAS_FACT",
+      "source_id": "scheme-cereals-development-programme-paddy-cbd58c86ba",
+      "target_id": "fact-scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8-27-a-qu-dce0980cb9",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8-27-a-qu-dce0980cb9",
+        "source_file": "data/farmerdata.md",
+        "source_line": 27,
+        "source_evidence": "a.Quality seed Distribution through seed village concept: A subsidy of Rs.5 per kg of paddy seeds will be allowed in the sale price at the time of purchase at the Agricultural Extension Centers or 50% cost whichever is less | All farmers are eligible to avail the subsidy under this scheme. Preference will be given to Small/Marginal women farmers and 30% flow will be assured to SC/ST | Assistant Agricultural officer at the Village Level"
+      }
+    },
+    {
+      "relationship_id": "rel-has-benefit-fact-scheme-tamil-nadu-cereals-development-programme-paddy-2-69706af133",
+      "relationship_type": "HAS_BENEFIT",
+      "source_id": "fact-scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8-27-a-qu-dce0980cb9",
+      "target_id": "benefit-a-quality-seed-distribution-through-seed-village-concept-a-subsidy-of-rs-fb87803feb",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8-27-a-qu-dce0980cb9",
+        "source_file": "data/farmerdata.md",
+        "source_line": 27,
+        "source_evidence": "a.Quality seed Distribution through seed village concept: A subsidy of Rs.5 per kg of paddy seeds will be allowed in the sale price at the time of purchase at the Agricultural Extension Centers or 50% cost whichever is less | All farmers are eligible to avail the subsidy under this scheme. Preference will be given to Small/Marginal women farmers and 30% flow will be assured to SC/ST | Assistant Agricultural officer at the Village Level"
+      }
+    },
+    {
+      "relationship_id": "rel-has-eligibility-fact-scheme-tamil-nadu-cereals-development-programme-pad-a5d2116355",
+      "relationship_type": "HAS_ELIGIBILITY",
+      "source_id": "fact-scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8-27-a-qu-dce0980cb9",
+      "target_id": "eligibility-all-farmers-are-eligible-to-avail-the-subsidy-under-this-scheme-preferen-14b59bdf04",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8-27-a-qu-dce0980cb9",
+        "source_file": "data/farmerdata.md",
+        "source_line": 27,
+        "source_evidence": "a.Quality seed Distribution through seed village concept: A subsidy of Rs.5 per kg of paddy seeds will be allowed in the sale price at the time of purchase at the Agricultural Extension Centers or 50% cost whichever is less | All farmers are eligible to avail the subsidy under this scheme. Preference will be given to Small/Marginal women farmers and 30% flow will be assured to SC/ST | Assistant Agricultural officer at the Village Level"
+      }
+    },
+    {
+      "relationship_id": "rel-contacts-officer-fact-scheme-tamil-nadu-cereals-development-programme-pa-d87f87fd47",
+      "relationship_type": "CONTACTS_OFFICER",
+      "source_id": "fact-scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8-27-a-qu-dce0980cb9",
+      "target_id": "officer-assistant-agricultural-officer-at-the-village-level-d2d9cb9314",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8-27-a-qu-dce0980cb9",
+        "source_file": "data/farmerdata.md",
+        "source_line": 27,
+        "source_evidence": "a.Quality seed Distribution through seed village concept: A subsidy of Rs.5 per kg of paddy seeds will be allowed in the sale price at the time of purchase at the Agricultural Extension Centers or 50% cost whichever is less | All farmers are eligible to avail the subsidy under this scheme. Preference will be given to Small/Marginal women farmers and 30% flow will be assured to SC/ST | Assistant Agricultural officer at the Village Level"
+      }
+    },
+    {
+      "relationship_id": "rel-has-fact-scheme-cereals-development-programme-paddy-cbd58c86ba-fact-sche-499bba59fe",
+      "relationship_type": "HAS_FACT",
+      "source_id": "scheme-cereals-development-programme-paddy-cbd58c86ba",
+      "target_id": "fact-scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8-28-b-de-81149b3ccf",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8-28-b-de-81149b3ccf",
+        "source_file": "data/farmerdata.md",
+        "source_line": 28,
+        "source_evidence": "b. Demonstrations on System of Rice Intensification: Assistance for improved seed, Conoweeder, Marker, Bio fertilizers and Micro Nutrient Mixture - Subsidy of Rs 3000 per demonstration of 0.4 Ha each. | This Scheme is in operation in all the districts of the state except Chennai, The Nilgiris and NFSM rice implementing districts of Nagapattinam, Tiruvarur, Sivagangai, Ramanathapuram and Pudukkottai. | Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level"
+      }
+    },
+    {
+      "relationship_id": "rel-has-benefit-fact-scheme-tamil-nadu-cereals-development-programme-paddy-2-17c1d413ec",
+      "relationship_type": "HAS_BENEFIT",
+      "source_id": "fact-scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8-28-b-de-81149b3ccf",
+      "target_id": "benefit-b-demonstrations-on-system-of-rice-intensification-assistance-for-improv-ccd6f0deec",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8-28-b-de-81149b3ccf",
+        "source_file": "data/farmerdata.md",
+        "source_line": 28,
+        "source_evidence": "b. Demonstrations on System of Rice Intensification: Assistance for improved seed, Conoweeder, Marker, Bio fertilizers and Micro Nutrient Mixture - Subsidy of Rs 3000 per demonstration of 0.4 Ha each. | This Scheme is in operation in all the districts of the state except Chennai, The Nilgiris and NFSM rice implementing districts of Nagapattinam, Tiruvarur, Sivagangai, Ramanathapuram and Pudukkottai. | Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level"
+      }
+    },
+    {
+      "relationship_id": "rel-has-eligibility-fact-scheme-tamil-nadu-cereals-development-programme-pad-7c17e1c2b5",
+      "relationship_type": "HAS_ELIGIBILITY",
+      "source_id": "fact-scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8-28-b-de-81149b3ccf",
+      "target_id": "eligibility-this-scheme-is-in-operation-in-all-the-districts-of-the-state-except-che-4587b61796",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8-28-b-de-81149b3ccf",
+        "source_file": "data/farmerdata.md",
+        "source_line": 28,
+        "source_evidence": "b. Demonstrations on System of Rice Intensification: Assistance for improved seed, Conoweeder, Marker, Bio fertilizers and Micro Nutrient Mixture - Subsidy of Rs 3000 per demonstration of 0.4 Ha each. | This Scheme is in operation in all the districts of the state except Chennai, The Nilgiris and NFSM rice implementing districts of Nagapattinam, Tiruvarur, Sivagangai, Ramanathapuram and Pudukkottai. | Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level"
+      }
+    },
+    {
+      "relationship_id": "rel-contacts-officer-fact-scheme-tamil-nadu-cereals-development-programme-pa-61b995da66",
+      "relationship_type": "CONTACTS_OFFICER",
+      "source_id": "fact-scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8-28-b-de-81149b3ccf",
+      "target_id": "officer-assistant-seed-officer-4aba4311d7",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8-28-b-de-81149b3ccf",
+        "source_file": "data/farmerdata.md",
+        "source_line": 28,
+        "source_evidence": "b. Demonstrations on System of Rice Intensification: Assistance for improved seed, Conoweeder, Marker, Bio fertilizers and Micro Nutrient Mixture - Subsidy of Rs 3000 per demonstration of 0.4 Ha each. | This Scheme is in operation in all the districts of the state except Chennai, The Nilgiris and NFSM rice implementing districts of Nagapattinam, Tiruvarur, Sivagangai, Ramanathapuram and Pudukkottai. | Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level"
+      }
+    },
+    {
+      "relationship_id": "rel-contacts-officer-fact-scheme-tamil-nadu-cereals-development-programme-pa-209f510e94",
+      "relationship_type": "CONTACTS_OFFICER",
+      "source_id": "fact-scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8-28-b-de-81149b3ccf",
+      "target_id": "officer-deputy-agricultural-officer-e266cf21b8",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8-28-b-de-81149b3ccf",
+        "source_file": "data/farmerdata.md",
+        "source_line": 28,
+        "source_evidence": "b. Demonstrations on System of Rice Intensification: Assistance for improved seed, Conoweeder, Marker, Bio fertilizers and Micro Nutrient Mixture - Subsidy of Rs 3000 per demonstration of 0.4 Ha each. | This Scheme is in operation in all the districts of the state except Chennai, The Nilgiris and NFSM rice implementing districts of Nagapattinam, Tiruvarur, Sivagangai, Ramanathapuram and Pudukkottai. | Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level"
+      }
+    },
+    {
+      "relationship_id": "rel-contacts-officer-fact-scheme-tamil-nadu-cereals-development-programme-pa-59e400761f",
+      "relationship_type": "CONTACTS_OFFICER",
+      "source_id": "fact-scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8-28-b-de-81149b3ccf",
+      "target_id": "officer-agricultural-officer-at-the-block-level-c903904c95",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8-28-b-de-81149b3ccf",
+        "source_file": "data/farmerdata.md",
+        "source_line": 28,
+        "source_evidence": "b. Demonstrations on System of Rice Intensification: Assistance for improved seed, Conoweeder, Marker, Bio fertilizers and Micro Nutrient Mixture - Subsidy of Rs 3000 per demonstration of 0.4 Ha each. | This Scheme is in operation in all the districts of the state except Chennai, The Nilgiris and NFSM rice implementing districts of Nagapattinam, Tiruvarur, Sivagangai, Ramanathapuram and Pudukkottai. | Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level"
+      }
+    },
+    {
+      "relationship_id": "rel-has-fact-scheme-cereals-development-programme-paddy-cbd58c86ba-fact-sche-d9c8b76786",
+      "relationship_type": "HAS_FACT",
+      "source_id": "scheme-cereals-development-programme-paddy-cbd58c86ba",
+      "target_id": "fact-scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8-29-c-in-5f936b6943",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8-29-c-in-5f936b6943",
+        "source_file": "data/farmerdata.md",
+        "source_line": 29,
+        "source_evidence": "c. Integrated Pest Management Demonstration cum Training @30 farmers per training (Farmers Field School) - A lumpsum provision of Rs.17,000 includes Honororium, Training material and conduct of field days |  | The Assistant Director of Agriculture at the Block Level. The Joint Director of Agriculture at the District Level"
+      }
+    },
+    {
+      "relationship_id": "rel-has-benefit-fact-scheme-tamil-nadu-cereals-development-programme-paddy-2-a86716464c",
+      "relationship_type": "HAS_BENEFIT",
+      "source_id": "fact-scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8-29-c-in-5f936b6943",
+      "target_id": "benefit-c-integrated-pest-management-demonstration-cum-training-30-farmers-per-t-7c6209f1ae",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8-29-c-in-5f936b6943",
+        "source_file": "data/farmerdata.md",
+        "source_line": 29,
+        "source_evidence": "c. Integrated Pest Management Demonstration cum Training @30 farmers per training (Farmers Field School) - A lumpsum provision of Rs.17,000 includes Honororium, Training material and conduct of field days |  | The Assistant Director of Agriculture at the Block Level. The Joint Director of Agriculture at the District Level"
+      }
+    },
+    {
+      "relationship_id": "rel-contacts-officer-fact-scheme-tamil-nadu-cereals-development-programme-pa-962b8d9206",
+      "relationship_type": "CONTACTS_OFFICER",
+      "source_id": "fact-scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8-29-c-in-5f936b6943",
+      "target_id": "officer-the-assistant-director-of-agriculture-at-the-block-level-add8ce1a6f",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8-29-c-in-5f936b6943",
+        "source_file": "data/farmerdata.md",
+        "source_line": 29,
+        "source_evidence": "c. Integrated Pest Management Demonstration cum Training @30 farmers per training (Farmers Field School) - A lumpsum provision of Rs.17,000 includes Honororium, Training material and conduct of field days |  | The Assistant Director of Agriculture at the Block Level. The Joint Director of Agriculture at the District Level"
+      }
+    },
+    {
+      "relationship_id": "rel-contacts-officer-fact-scheme-tamil-nadu-cereals-development-programme-pa-4fb3f8d00e",
+      "relationship_type": "CONTACTS_OFFICER",
+      "source_id": "fact-scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8-29-c-in-5f936b6943",
+      "target_id": "officer-the-joint-director-of-agriculture-at-the-district-level-5a860afe1f",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-cereals-development-programme-paddy-23873ce4c8-29-c-in-5f936b6943",
+        "source_file": "data/farmerdata.md",
+        "source_line": 29,
+        "source_evidence": "c. Integrated Pest Management Demonstration cum Training @30 farmers per training (Farmers Field School) - A lumpsum provision of Rs.17,000 includes Honororium, Training material and conduct of field days |  | The Assistant Director of Agriculture at the Block Level. The Joint Director of Agriculture at the District Level"
+      }
+    },
+    {
+      "relationship_id": "rel-has-fact-scheme-tamil-nadu-agricultural-modernization-and-water-bodies-r-43f2c2bc2d",
+      "relationship_type": "HAS_FACT",
+      "source_id": "scheme-tamil-nadu-agricultural-modernization-and-water-bodies-restoration-manag-7126b7ddc9",
+      "target_id": "fact-scheme-tamil-nadu-iamwarm-76b6695e1d-35-a-demonstrations-paddy-sri-1-ha--1908fb24c4",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-iamwarm-76b6695e1d-35-a-demonstrations-paddy-sri-1-ha--1908fb24c4",
+        "source_file": "data/farmerdata.md",
+        "source_line": 35,
+        "source_evidence": "a.Demonstrations Paddy SRI (1 ha ) 100% subsidy (or) Rs.6,000/- | All farmers through Water Users’ Association in the respective phase I (2007-08), Phase II (2008-09), Phase III (2009-10) are benefited under this scheme. | Assistant Agricultural officer at the Village Level"
+      }
+    },
+    {
+      "relationship_id": "rel-has-benefit-fact-scheme-tamil-nadu-iamwarm-76b6695e1d-35-a-demonstration-af83db7539",
+      "relationship_type": "HAS_BENEFIT",
+      "source_id": "fact-scheme-tamil-nadu-iamwarm-76b6695e1d-35-a-demonstrations-paddy-sri-1-ha--1908fb24c4",
+      "target_id": "benefit-a-demonstrations-paddy-sri-1-ha-100-subsidy-or-rs-6-000-ac1fb06506",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-iamwarm-76b6695e1d-35-a-demonstrations-paddy-sri-1-ha--1908fb24c4",
+        "source_file": "data/farmerdata.md",
+        "source_line": 35,
+        "source_evidence": "a.Demonstrations Paddy SRI (1 ha ) 100% subsidy (or) Rs.6,000/- | All farmers through Water Users’ Association in the respective phase I (2007-08), Phase II (2008-09), Phase III (2009-10) are benefited under this scheme. | Assistant Agricultural officer at the Village Level"
+      }
+    },
+    {
+      "relationship_id": "rel-has-eligibility-fact-scheme-tamil-nadu-iamwarm-76b6695e1d-35-a-demonstra-a4a356128e",
+      "relationship_type": "HAS_ELIGIBILITY",
+      "source_id": "fact-scheme-tamil-nadu-iamwarm-76b6695e1d-35-a-demonstrations-paddy-sri-1-ha--1908fb24c4",
+      "target_id": "eligibility-all-farmers-through-water-users-association-in-the-respective-phase-i-20-a06b82fd14",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-iamwarm-76b6695e1d-35-a-demonstrations-paddy-sri-1-ha--1908fb24c4",
+        "source_file": "data/farmerdata.md",
+        "source_line": 35,
+        "source_evidence": "a.Demonstrations Paddy SRI (1 ha ) 100% subsidy (or) Rs.6,000/- | All farmers through Water Users’ Association in the respective phase I (2007-08), Phase II (2008-09), Phase III (2009-10) are benefited under this scheme. | Assistant Agricultural officer at the Village Level"
+      }
+    },
+    {
+      "relationship_id": "rel-contacts-officer-fact-scheme-tamil-nadu-iamwarm-76b6695e1d-35-a-demonstr-fc64fb1f89",
+      "relationship_type": "CONTACTS_OFFICER",
+      "source_id": "fact-scheme-tamil-nadu-iamwarm-76b6695e1d-35-a-demonstrations-paddy-sri-1-ha--1908fb24c4",
+      "target_id": "officer-assistant-agricultural-officer-at-the-village-level-d2d9cb9314",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-iamwarm-76b6695e1d-35-a-demonstrations-paddy-sri-1-ha--1908fb24c4",
+        "source_file": "data/farmerdata.md",
+        "source_line": 35,
+        "source_evidence": "a.Demonstrations Paddy SRI (1 ha ) 100% subsidy (or) Rs.6,000/- | All farmers through Water Users’ Association in the respective phase I (2007-08), Phase II (2008-09), Phase III (2009-10) are benefited under this scheme. | Assistant Agricultural officer at the Village Level"
+      }
+    },
+    {
+      "relationship_id": "rel-has-fact-scheme-tamil-nadu-agricultural-modernization-and-water-bodies-r-30ba9eb382",
+      "relationship_type": "HAS_FACT",
+      "source_id": "scheme-tamil-nadu-agricultural-modernization-and-water-bodies-restoration-manag-7126b7ddc9",
+      "target_id": "fact-scheme-tamil-nadu-iamwarm-76b6695e1d-36-assistant-seed-officer-deputy-ag-10042ad22c",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-iamwarm-76b6695e1d-36-assistant-seed-officer-deputy-ag-10042ad22c",
+        "source_file": "data/farmerdata.md",
+        "source_line": 36,
+        "source_evidence": " |  | Assistant seed officer /Deputy Agricultural Officer / Agricultural Officer at the Block Level"
+      }
+    },
+    {
+      "relationship_id": "rel-contacts-officer-fact-scheme-tamil-nadu-iamwarm-76b6695e1d-36-assistant--d348b507f0",
+      "relationship_type": "CONTACTS_OFFICER",
+      "source_id": "fact-scheme-tamil-nadu-iamwarm-76b6695e1d-36-assistant-seed-officer-deputy-ag-10042ad22c",
+      "target_id": "officer-assistant-seed-officer-4aba4311d7",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-iamwarm-76b6695e1d-36-assistant-seed-officer-deputy-ag-10042ad22c",
+        "source_file": "data/farmerdata.md",
+        "source_line": 36,
+        "source_evidence": " |  | Assistant seed officer /Deputy Agricultural Officer / Agricultural Officer at the Block Level"
+      }
+    },
+    {
+      "relationship_id": "rel-contacts-officer-fact-scheme-tamil-nadu-iamwarm-76b6695e1d-36-assistant--8bfc802c18",
+      "relationship_type": "CONTACTS_OFFICER",
+      "source_id": "fact-scheme-tamil-nadu-iamwarm-76b6695e1d-36-assistant-seed-officer-deputy-ag-10042ad22c",
+      "target_id": "officer-deputy-agricultural-officer-e266cf21b8",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-iamwarm-76b6695e1d-36-assistant-seed-officer-deputy-ag-10042ad22c",
+        "source_file": "data/farmerdata.md",
+        "source_line": 36,
+        "source_evidence": " |  | Assistant seed officer /Deputy Agricultural Officer / Agricultural Officer at the Block Level"
+      }
+    },
+    {
+      "relationship_id": "rel-contacts-officer-fact-scheme-tamil-nadu-iamwarm-76b6695e1d-36-assistant--5d8887457b",
+      "relationship_type": "CONTACTS_OFFICER",
+      "source_id": "fact-scheme-tamil-nadu-iamwarm-76b6695e1d-36-assistant-seed-officer-deputy-ag-10042ad22c",
+      "target_id": "officer-agricultural-officer-at-the-block-level-c903904c95",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-iamwarm-76b6695e1d-36-assistant-seed-officer-deputy-ag-10042ad22c",
+        "source_file": "data/farmerdata.md",
+        "source_line": 36,
+        "source_evidence": " |  | Assistant seed officer /Deputy Agricultural Officer / Agricultural Officer at the Block Level"
+      }
+    },
+    {
+      "relationship_id": "rel-has-fact-scheme-tamil-nadu-agricultural-modernization-and-water-bodies-r-f556c4eb83",
+      "relationship_type": "HAS_FACT",
+      "source_id": "scheme-tamil-nadu-agricultural-modernization-and-water-bodies-restoration-manag-7126b7ddc9",
+      "target_id": "fact-scheme-tamil-nadu-iamwarm-76b6695e1d-37-the-assistant-director-of-agricu-1eec5de665",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-iamwarm-76b6695e1d-37-the-assistant-director-of-agricu-1eec5de665",
+        "source_file": "data/farmerdata.md",
+        "source_line": 37,
+        "source_evidence": " |  | The Assistant Director of Agriculture at the Block Level"
+      }
+    },
+    {
+      "relationship_id": "rel-contacts-officer-fact-scheme-tamil-nadu-iamwarm-76b6695e1d-37-the-assist-4dbdd249aa",
+      "relationship_type": "CONTACTS_OFFICER",
+      "source_id": "fact-scheme-tamil-nadu-iamwarm-76b6695e1d-37-the-assistant-director-of-agricu-1eec5de665",
+      "target_id": "officer-the-assistant-director-of-agriculture-at-the-block-level-add8ce1a6f",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-iamwarm-76b6695e1d-37-the-assistant-director-of-agricu-1eec5de665",
+        "source_file": "data/farmerdata.md",
+        "source_line": 37,
+        "source_evidence": " |  | The Assistant Director of Agriculture at the Block Level"
+      }
+    },
+    {
+      "relationship_id": "rel-has-fact-scheme-tamil-nadu-agricultural-modernization-and-water-bodies-r-788e4e50e7",
+      "relationship_type": "HAS_FACT",
+      "source_id": "scheme-tamil-nadu-agricultural-modernization-and-water-bodies-restoration-manag-7126b7ddc9",
+      "target_id": "fact-scheme-tamil-nadu-iamwarm-76b6695e1d-38-the-joint-director-of-agricultur-d264494896",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-iamwarm-76b6695e1d-38-the-joint-director-of-agricultur-d264494896",
+        "source_file": "data/farmerdata.md",
+        "source_line": 38,
+        "source_evidence": " |  | The Joint Director of Agriculture at the District Level"
+      }
+    },
+    {
+      "relationship_id": "rel-contacts-officer-fact-scheme-tamil-nadu-iamwarm-76b6695e1d-38-the-joint--04c52834a1",
+      "relationship_type": "CONTACTS_OFFICER",
+      "source_id": "fact-scheme-tamil-nadu-iamwarm-76b6695e1d-38-the-joint-director-of-agricultur-d264494896",
+      "target_id": "officer-the-joint-director-of-agriculture-at-the-district-level-5a860afe1f",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-iamwarm-76b6695e1d-38-the-joint-director-of-agricultur-d264494896",
+        "source_file": "data/farmerdata.md",
+        "source_line": 38,
+        "source_evidence": " |  | The Joint Director of Agriculture at the District Level"
+      }
+    },
+    {
+      "relationship_id": "rel-has-fact-scheme-seed-village-scheme-1ac8f133eb-fact-scheme-tamil-nadu-se-ff5f6cc0b1",
+      "relationship_type": "HAS_FACT",
+      "source_id": "scheme-seed-village-scheme-1ac8f133eb",
+      "target_id": "fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-44-a-distribution-of-fo-83fa0e6e10",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-44-a-distribution-of-fo-83fa0e6e10",
+        "source_file": "data/farmerdata.md",
+        "source_line": 44,
+        "source_evidence": "a.Distribution of Foundation / Certifiedseeds of Paddy at 50% cost for the production of quality seeds by farmers | All the farmers in the State who are willing to produce quality seeds from their lands for their own use and for distribution to other farmers. | Assistant Agricultural officer at the Village Level"
+      }
+    },
+    {
+      "relationship_id": "rel-has-benefit-fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-44-a-d-3a1e7d0ed1",
+      "relationship_type": "HAS_BENEFIT",
+      "source_id": "fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-44-a-distribution-of-fo-83fa0e6e10",
+      "target_id": "benefit-a-distribution-of-foundation-certifiedseeds-of-paddy-at-50-cost-for-the--3b75b598fe",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-44-a-distribution-of-fo-83fa0e6e10",
+        "source_file": "data/farmerdata.md",
+        "source_line": 44,
+        "source_evidence": "a.Distribution of Foundation / Certifiedseeds of Paddy at 50% cost for the production of quality seeds by farmers | All the farmers in the State who are willing to produce quality seeds from their lands for their own use and for distribution to other farmers. | Assistant Agricultural officer at the Village Level"
+      }
+    },
+    {
+      "relationship_id": "rel-has-eligibility-fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-44-311c745d34",
+      "relationship_type": "HAS_ELIGIBILITY",
+      "source_id": "fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-44-a-distribution-of-fo-83fa0e6e10",
+      "target_id": "eligibility-all-the-farmers-in-the-state-who-are-willing-to-produce-quality-seeds-fr-08e8ce88d0",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-44-a-distribution-of-fo-83fa0e6e10",
+        "source_file": "data/farmerdata.md",
+        "source_line": 44,
+        "source_evidence": "a.Distribution of Foundation / Certifiedseeds of Paddy at 50% cost for the production of quality seeds by farmers | All the farmers in the State who are willing to produce quality seeds from their lands for their own use and for distribution to other farmers. | Assistant Agricultural officer at the Village Level"
+      }
+    },
+    {
+      "relationship_id": "rel-contacts-officer-fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-4-7634c64291",
+      "relationship_type": "CONTACTS_OFFICER",
+      "source_id": "fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-44-a-distribution-of-fo-83fa0e6e10",
+      "target_id": "officer-assistant-agricultural-officer-at-the-village-level-d2d9cb9314",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-44-a-distribution-of-fo-83fa0e6e10",
+        "source_file": "data/farmerdata.md",
+        "source_line": 44,
+        "source_evidence": "a.Distribution of Foundation / Certifiedseeds of Paddy at 50% cost for the production of quality seeds by farmers | All the farmers in the State who are willing to produce quality seeds from their lands for their own use and for distribution to other farmers. | Assistant Agricultural officer at the Village Level"
+      }
+    },
+    {
+      "relationship_id": "rel-has-fact-scheme-seed-village-scheme-1ac8f133eb-fact-scheme-tamil-nadu-se-510d11d8dc",
+      "relationship_type": "HAS_FACT",
+      "source_id": "scheme-seed-village-scheme-1ac8f133eb",
+      "target_id": "fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-45-b-three-days-trainin-56b7f23485",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-45-b-three-days-trainin-56b7f23485",
+        "source_file": "data/farmerdata.md",
+        "source_line": 45,
+        "source_evidence": "b.Three Days Training on seed production technology in three important phases of the crops to farmers who receive seeds from the department @ 50% cost for production of quality Seeds. 50 farmers per training totally 8000 training per year. |  | Assistant seed officer /Deputy Agricultural Officer / Agricultural Officer at the Block Level"
+      }
+    },
+    {
+      "relationship_id": "rel-has-benefit-fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-45-b-t-2b02827d6e",
+      "relationship_type": "HAS_BENEFIT",
+      "source_id": "fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-45-b-three-days-trainin-56b7f23485",
+      "target_id": "benefit-b-three-days-training-on-seed-production-technology-in-three-important-p-8fd94f16e7",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-45-b-three-days-trainin-56b7f23485",
+        "source_file": "data/farmerdata.md",
+        "source_line": 45,
+        "source_evidence": "b.Three Days Training on seed production technology in three important phases of the crops to farmers who receive seeds from the department @ 50% cost for production of quality Seeds. 50 farmers per training totally 8000 training per year. |  | Assistant seed officer /Deputy Agricultural Officer / Agricultural Officer at the Block Level"
+      }
+    },
+    {
+      "relationship_id": "rel-contacts-officer-fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-4-5ad65db5de",
+      "relationship_type": "CONTACTS_OFFICER",
+      "source_id": "fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-45-b-three-days-trainin-56b7f23485",
+      "target_id": "officer-assistant-seed-officer-4aba4311d7",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-45-b-three-days-trainin-56b7f23485",
+        "source_file": "data/farmerdata.md",
+        "source_line": 45,
+        "source_evidence": "b.Three Days Training on seed production technology in three important phases of the crops to farmers who receive seeds from the department @ 50% cost for production of quality Seeds. 50 farmers per training totally 8000 training per year. |  | Assistant seed officer /Deputy Agricultural Officer / Agricultural Officer at the Block Level"
+      }
+    },
+    {
+      "relationship_id": "rel-contacts-officer-fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-4-8ab0577453",
+      "relationship_type": "CONTACTS_OFFICER",
+      "source_id": "fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-45-b-three-days-trainin-56b7f23485",
+      "target_id": "officer-deputy-agricultural-officer-e266cf21b8",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-45-b-three-days-trainin-56b7f23485",
+        "source_file": "data/farmerdata.md",
+        "source_line": 45,
+        "source_evidence": "b.Three Days Training on seed production technology in three important phases of the crops to farmers who receive seeds from the department @ 50% cost for production of quality Seeds. 50 farmers per training totally 8000 training per year. |  | Assistant seed officer /Deputy Agricultural Officer / Agricultural Officer at the Block Level"
+      }
+    },
+    {
+      "relationship_id": "rel-contacts-officer-fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-4-2b36a63207",
+      "relationship_type": "CONTACTS_OFFICER",
+      "source_id": "fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-45-b-three-days-trainin-56b7f23485",
+      "target_id": "officer-agricultural-officer-at-the-block-level-c903904c95",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-45-b-three-days-trainin-56b7f23485",
+        "source_file": "data/farmerdata.md",
+        "source_line": 45,
+        "source_evidence": "b.Three Days Training on seed production technology in three important phases of the crops to farmers who receive seeds from the department @ 50% cost for production of quality Seeds. 50 farmers per training totally 8000 training per year. |  | Assistant seed officer /Deputy Agricultural Officer / Agricultural Officer at the Block Level"
+      }
+    },
+    {
+      "relationship_id": "rel-has-fact-scheme-seed-village-scheme-1ac8f133eb-fact-scheme-tamil-nadu-se-33a0551e60",
+      "relationship_type": "HAS_FACT",
+      "source_id": "scheme-seed-village-scheme-1ac8f133eb",
+      "target_id": "fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-46-c-supply-of-storage--0e8c9ef7ce",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-46-c-supply-of-storage--0e8c9ef7ce",
+        "source_file": "data/farmerdata.md",
+        "source_line": 46,
+        "source_evidence": "c. Supply of Storage Bin to the farmers. Rs.3000/- for 20 qtl bin and Rs.1500/- for 10 qtl. bin (or) 33% cost of bin |  | The Assistant Director of Agriculture at the Block Level"
+      }
+    },
+    {
+      "relationship_id": "rel-has-benefit-fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-46-c-s-43d10d915f",
+      "relationship_type": "HAS_BENEFIT",
+      "source_id": "fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-46-c-supply-of-storage--0e8c9ef7ce",
+      "target_id": "benefit-c-supply-of-storage-bin-to-the-farmers-rs-3000-for-20-qtl-bin-and-rs-150-59d2afc523",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-46-c-supply-of-storage--0e8c9ef7ce",
+        "source_file": "data/farmerdata.md",
+        "source_line": 46,
+        "source_evidence": "c. Supply of Storage Bin to the farmers. Rs.3000/- for 20 qtl bin and Rs.1500/- for 10 qtl. bin (or) 33% cost of bin |  | The Assistant Director of Agriculture at the Block Level"
+      }
+    },
+    {
+      "relationship_id": "rel-contacts-officer-fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-4-c81e1d4f52",
+      "relationship_type": "CONTACTS_OFFICER",
+      "source_id": "fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-46-c-supply-of-storage--0e8c9ef7ce",
+      "target_id": "officer-the-assistant-director-of-agriculture-at-the-block-level-add8ce1a6f",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-46-c-supply-of-storage--0e8c9ef7ce",
+        "source_file": "data/farmerdata.md",
+        "source_line": 46,
+        "source_evidence": "c. Supply of Storage Bin to the farmers. Rs.3000/- for 20 qtl bin and Rs.1500/- for 10 qtl. bin (or) 33% cost of bin |  | The Assistant Director of Agriculture at the Block Level"
+      }
+    },
+    {
+      "relationship_id": "rel-has-fact-scheme-seed-village-scheme-1ac8f133eb-fact-scheme-tamil-nadu-se-3b1a2a0b56",
+      "relationship_type": "HAS_FACT",
+      "source_id": "scheme-seed-village-scheme-1ac8f133eb",
+      "target_id": "fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-47-rs-2000-for-20-qtl-b-f5757a4a03",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-47-rs-2000-for-20-qtl-b-f5757a4a03",
+        "source_file": "data/farmerdata.md",
+        "source_line": 47,
+        "source_evidence": "Rs.2000/- for 20 qtl bin and Rs.1000/- for 10 qtl. bin (or) 25% cost of bin |  | The Joint Director of Agriculture at the District Level"
+      }
+    },
+    {
+      "relationship_id": "rel-has-benefit-fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-47-rs--47cb924973",
+      "relationship_type": "HAS_BENEFIT",
+      "source_id": "fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-47-rs-2000-for-20-qtl-b-f5757a4a03",
+      "target_id": "benefit-rs-2000-for-20-qtl-bin-and-rs-1000-for-10-qtl-bin-or-25-cost-of-bin-583811b518",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-47-rs-2000-for-20-qtl-b-f5757a4a03",
+        "source_file": "data/farmerdata.md",
+        "source_line": 47,
+        "source_evidence": "Rs.2000/- for 20 qtl bin and Rs.1000/- for 10 qtl. bin (or) 25% cost of bin |  | The Joint Director of Agriculture at the District Level"
+      }
+    },
+    {
+      "relationship_id": "rel-contacts-officer-fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-4-eeda6399fa",
+      "relationship_type": "CONTACTS_OFFICER",
+      "source_id": "fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-47-rs-2000-for-20-qtl-b-f5757a4a03",
+      "target_id": "officer-the-joint-director-of-agriculture-at-the-district-level-5a860afe1f",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-seed-village-scheme-6cc0dcd8df-47-rs-2000-for-20-qtl-b-f5757a4a03",
+        "source_file": "data/farmerdata.md",
+        "source_line": 47,
+        "source_evidence": "Rs.2000/- for 20 qtl bin and Rs.1000/- for 10 qtl. bin (or) 25% cost of bin |  | The Joint Director of Agriculture at the District Level"
+      }
+    },
+    {
+      "relationship_id": "rel-has-fact-scheme-national-food-security-mission-rice-63727bc05d-fact-sche-e4403b6b94",
+      "relationship_type": "HAS_FACT",
+      "source_id": "scheme-national-food-security-mission-rice-63727bc05d",
+      "target_id": "fact-scheme-tamil-nadu-national-food-security-mission-rice-869a742290-53-inpu-5e62b96b2f",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-national-food-security-mission-rice-869a742290-53-inpu-5e62b96b2f",
+        "source_file": "data/farmerdata.md",
+        "source_line": 53,
+        "source_evidence": "Inputs for the Demonstration on improved package of practice @ Rs.2500/- Demo of 0.4 ha or 50% cost whichever is less Inputs for the Demonstration on SRI @ Rs.3000/- Demo of 0.4 ha or 50% cost whichever is less Inputs for the Demonstration on Hybrid rice technology @ Rs.3000/- demo of 0.4 ha or 50% cost whichever is less Production incentive Hybrid rice seeds @ Rs.1000/-qtl Distribution subsidy of Hybrid rice seeds @ Rs.2000/-qtl or 50% cost whichever is less Incentives for Micro Nutrients @ Rs.500/-ha or 50% cost whichever is less Incentives for Conoweeder and otherFarm Implements @ Rs.3000/- implement per farmer or 50% cost whichever is less Plant Protection Chemicals and Bio-Pesticides @ of 50% subsidy or Rs.500/- ha whichever is less. Distribution of Transplanter at Rs.70,000/-(or) 50% cost whichever is less | All farmers in the National Food Security Mission Rice districts. 33% of the allocation to SF / MF / Women farmers. 16% of the total allocation to SC farmers and 8% to ST farmers. Assistance limited to five hectare per farmer. All farmers in the National Food Security Mission Rice districts. 33% of the allocation to SF / MF / Women farmers. 16% of the total allocation to SC farmers and 8% to ST farmers. Assistance limited to five hectare per farmer. | Assistant Agricultural officer at the Village Level Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level The Assistant Director of Agriculture at the Block Level The Joint Director of Agriculture at the District Level"
+      }
+    },
+    {
+      "relationship_id": "rel-has-benefit-fact-scheme-tamil-nadu-national-food-security-mission-rice-8-daa97f13b0",
+      "relationship_type": "HAS_BENEFIT",
+      "source_id": "fact-scheme-tamil-nadu-national-food-security-mission-rice-869a742290-53-inpu-5e62b96b2f",
+      "target_id": "benefit-inputs-for-the-demonstration-on-improved-package-of-practice-rs-2500-dem-62369e3fda",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-national-food-security-mission-rice-869a742290-53-inpu-5e62b96b2f",
+        "source_file": "data/farmerdata.md",
+        "source_line": 53,
+        "source_evidence": "Inputs for the Demonstration on improved package of practice @ Rs.2500/- Demo of 0.4 ha or 50% cost whichever is less Inputs for the Demonstration on SRI @ Rs.3000/- Demo of 0.4 ha or 50% cost whichever is less Inputs for the Demonstration on Hybrid rice technology @ Rs.3000/- demo of 0.4 ha or 50% cost whichever is less Production incentive Hybrid rice seeds @ Rs.1000/-qtl Distribution subsidy of Hybrid rice seeds @ Rs.2000/-qtl or 50% cost whichever is less Incentives for Micro Nutrients @ Rs.500/-ha or 50% cost whichever is less Incentives for Conoweeder and otherFarm Implements @ Rs.3000/- implement per farmer or 50% cost whichever is less Plant Protection Chemicals and Bio-Pesticides @ of 50% subsidy or Rs.500/- ha whichever is less. Distribution of Transplanter at Rs.70,000/-(or) 50% cost whichever is less | All farmers in the National Food Security Mission Rice districts. 33% of the allocation to SF / MF / Women farmers. 16% of the total allocation to SC farmers and 8% to ST farmers. Assistance limited to five hectare per farmer. All farmers in the National Food Security Mission Rice districts. 33% of the allocation to SF / MF / Women farmers. 16% of the total allocation to SC farmers and 8% to ST farmers. Assistance limited to five hectare per farmer. | Assistant Agricultural officer at the Village Level Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level The Assistant Director of Agriculture at the Block Level The Joint Director of Agriculture at the District Level"
+      }
+    },
+    {
+      "relationship_id": "rel-has-eligibility-fact-scheme-tamil-nadu-national-food-security-mission-ri-f4f599cc02",
+      "relationship_type": "HAS_ELIGIBILITY",
+      "source_id": "fact-scheme-tamil-nadu-national-food-security-mission-rice-869a742290-53-inpu-5e62b96b2f",
+      "target_id": "eligibility-all-farmers-in-the-national-food-security-mission-rice-districts-33-of-t-d2a9b26541",
+      "properties": {
+        "fact_id": "fact-scheme-tamil-nadu-national-food-security-mission-rice-869a742290-53-inpu-5e62b96b2f",
+        "source_file": "data/farmerdata.md",
+        "source_line": 53,
+        "source_evidence": "Inputs for the Demonstration on improved package of practice @ Rs.2500/- Demo of 0.4 ha or 50% cost whichever is less Inputs for the Demonstration on SRI @ Rs.3000/- Demo of 0.4 ha or 50% cost whichever is less Inputs for the Demonstration on Hybrid rice technology @ Rs.3000/- demo of 0.4 ha or 50% cost whichever is less Production incentive Hybrid rice seeds @ Rs.1000/-qtl Distribution subsidy of Hybrid rice seeds @ Rs.2000/-qtl or 50% cost whichever is less Incentives for Micro Nutrients @ Rs.500/-ha or 50% cost whichever is less Incentives for Conoweeder and otherFarm Implements @ Rs.3000/- implement per farmer or 50% cost whichever is less Plant Protection Chemicals and Bio-Pesticides @ of 50% subsidy or Rs.500/- ha whichever is less. Distribution of Transplanter at Rs.70,000/-(or) 50% cost whichever is less | All farmers in the National Food Security Mission Rice districts. 33% of the allocation to SF / MF / Women farmers. 16% of the total allocation to SC farmers and 8% to ST farmers. Assistance limited to five hectare per farmer. All farmers in the National Food Security Mission Rice districts. 33% of the allocation to SF / MF / Women farmers. 16% of the total allocation to SC farmers and 8% to ST farmers. Assistance limited to five hectare per farmer. | Assistant Agricultural officer at the Village Level Assistant Seed Officer / Deputy Agricultural Officer / Agricultural Officer at the Block Level The Assistant Director of Agriculture at the Block Level The Joint Director of Agriculture at the District Level"
+      }
+    }
+  ]
+}

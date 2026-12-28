@@ -1,0 +1,12 @@
+{
+  "index_format_version": 2,
+  "source_file": "farmerdata.md",
+  "source_sha256": "4184ca189227c3bc9cbba1e1a9cc04b9d962362830b9d0cbcefbb2152db15f41",
+  "chunk_manifest_sha256": "6c365ef979ef0699202767be7f13cfffd4341a70d6cd5298b3111367198f30c6",
+  "embedding_model": "text-embedding-3-small",
+  "chunk_size": 1200,
+  "chunk_overlap": 150,
+  "chunk_count": 40,
+  "embedding_dimension": 1536,
+  "built_at": "2026-12-29 02:49:48"
+}

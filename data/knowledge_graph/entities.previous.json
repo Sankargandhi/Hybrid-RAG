@@ -1,0 +1,1009 @@
+{
+  "metadata": {
+    "source_file": "data\\farmerdata.md",
+    "extraction_method": "deterministic scheme-aware Markdown table parsing; row-preserving facts; no LLM-generated table associations",
+    "generated_at_utc": "2026-12-28T20:32:44.489101+00:00",
+    "table_count": 24,
+    "scheme_count": 8,
+    "fact_count": 31,
+    "entity_count": 17,
+    "entity_type_counts": {
+      "Scheme": 8,
+      "Officer": 3,
+      "Department": 1,
+      "Beneficiary": 5
+    },
+    "review_status": "pending",
+    "neo4j_imported": false
+  },
+  "scheme_records": [
+    {
+      "scheme_id": "scheme-integrated-cereal-development-programme-icdp-ric-80b3b58519",
+      "name": "Integrated Cereal Development Programme (ICDP)-Rice Sponsored by Central Government Funding Pattern - 100 % central sponsored Description The major programme components covered under the ICDP-Rice are as under : i) Field Demonstration ii) Farmers Field School iii) IPM Demonstration iv) Seed Distribution v) Farmers Training vi) Sprayer P.P. Equipment vii) Hand Tool viii) Farm Implements ix) Power Tiller Eligibility criteria - All Categories of Farmers Beneficiaries - Individual,Family,Community,Women,other Details - Subsidy is available under the Scheme on various components including agriculture implements such as Plant Protection Equipments. Subsidy is also available on certified quality seeds and IPM demonstrations. Subsidy per farmer or per activity should not exceed 25% of the cost or the present subsidy level approved under the schemes, whichever is lower How to Avail - Selection of beneficiaries to be done through recommendation of District Agriculture Officer",
+      "source_label": "2.Integrated Cereal Development Programme (ICDP)-Rice Sponsored by Central Government Funding Pattern - 100 % central sponsored Description The major programme components covered under the ICDP-Rice are as under : i) Field Demonstration ii) Farmers Field School iii) IPM Demonstration iv) Seed Distribution v) Farmers Training vi) Sprayer P.P. Equipment vii) Hand Tool viii) Farm Implements ix) Power Tiller Eligibility criteria - All Categories of Farmers Beneficiaries - Individual,Family,Community,Women,other Details - Subsidy is available under the Scheme on various components including agriculture implements such as Plant Protection Equipments. Subsidy is also available on certified quality seeds and IPM demonstrations. Subsidy per farmer or per activity should not exceed 25% of the cost or the present subsidy level approved under the schemes, whichever is lower How to Avail - Selection of beneficiaries to be done through recommendation of District Agriculture Officer.",
+      "region": null,
+      "source_sections": [],
+      "source_lines": [
+        242
+      ],
+      "fact_ids": []
+    },
+    {
+      "scheme_id": "scheme-minikit-programme-for-rice-ministry-of-agricultu-7610438375",
+      "name": "Minikit Programme for Rice: Ministry of Agriculture Sponsored by Central Government Funding Pattern The programme is 100% funded by the Government of India. Ministry/Department Department of Agriculture & Cooperation Description The objective of the scheme is to increase the productivity by popularising the use of newly released hybrid/high yielding varieties and spread the area coverage under location specific high yielding varieties/hybrids. Eligibility criteria All states are eligible to avail this scheme. How to Avail The benefits of the scheme reach the farmers through State Departments of Agriculture",
+      "source_label": "3. Minikit Programme for Rice: Ministry of Agriculture Sponsored by Central Government Funding Pattern The programme is 100% funded by the Government of India. Ministry/Department Department of Agriculture & Cooperation Description The objective of the scheme is to increase the productivity by popularising the use of newly released hybrid/high yielding varieties and spread the area coverage under location specific high yielding varieties/hybrids. Eligibility criteria All states are eligible to avail this scheme. How to Avail The benefits of the scheme reach the farmers through State Departments of Agriculture",
+      "region": null,
+      "source_sections": [],
+      "source_lines": [
+        244
+      ],
+      "fact_ids": [
+        "fact-row-24-245-scheme-minikit-programme-for-rice-min-a7196c04bf",
+        "fact-row-24-245-scheme-minikit-programme-for-rice-min-bae5d02054",
+        "fact-row-24-245-scheme-minikit-programme-for-rice-min-d851f29885",
+        "fact-row-24-247-scheme-minikit-programme-for-rice-min-fc376b01aa",
+        "fact-row-24-247-scheme-minikit-programme-for-rice-min-c781df312a",
+        "fact-row-24-247-scheme-minikit-programme-for-rice-min-d14edc71ef",
+        "fact-row-24-248-scheme-minikit-programme-for-rice-min-561285c0d2",
+        "fact-row-24-248-scheme-minikit-programme-for-rice-min-e2c718d27b"
+      ]
+    },
+    {
+      "scheme_id": "scheme-national-agricult-ural-insurance-scheme-nais-ben-86c3acabbe",
+      "name": "National Agricult-ural Insurance Scheme (NAIS) Beneficiaries: Scheme is available to all farmers loanee and non-loanee both irrespective of the size of their holding. Objectives/facilities: To provide insurance coverage and financial support to the farmers in the event of failure of any of the notified crop as a result of natural calamities, pests and diseases attack. To encourage the farmers to adopt progressive farming practices, high value in-puts and high technology in agriculture. To help to stabilize farm incomes, particularly in disaster years. General Insurance Corporation of India (GIC) is the Implementing Agency. Sum insured may extend to the value of threshold yield of the area insured. Provides subsidy of 50 percent in premium of small and marginal farmers. The subsidy will be phased out over a period of 5 years on sunset basis",
+      "source_label": "5. National Agricult-ural Insurance Scheme (NAIS) Beneficiaries: Scheme is available to all farmers loanee and non-loanee both irrespective of the size of their holding. Objectives/facilities: To provide insurance coverage and financial support to the farmers in the event of failure of any of the notified crop as a result of natural calamities, pests and diseases attack. To encourage the farmers to adopt progressive farming practices, high value in-puts and high technology in agriculture. To help to stabilize farm incomes, particularly in disaster years. General Insurance Corporation of India (GIC) is the Implementing Agency. Sum insured may extend to the value of threshold yield of the area insured. Provides subsidy of 50 percent in premium of small and marginal farmers. The subsidy will be phased out over a period of 5 years on sunset basis.",
+      "region": null,
+      "source_sections": [],
+      "source_lines": [
+        249
+      ],
+      "fact_ids": []
+    },
+    {
+      "scheme_id": "scheme-kerala-crop-insurance-scheme-df01914a3f",
+      "name": "Crop Insurance Scheme",
+      "source_label": "Crop Insurance Scheme",
+      "region": "Kerala",
+      "source_sections": [
+        "Kerala scheme profiles"
+      ],
+      "source_lines": [
+        120
+      ],
+      "fact_ids": [
+        "fact-10-121-funding-state-government-7c64192706",
+        "fact-10-122-funding-100-by-state-government-166c9db2ae",
+        "fact-10-123-department-agriculture-department-465fec9864",
+        "fact-10-124-description-farmers-in-the-state-face-pro-bee7cdbcac",
+        "fact-10-125-beneficiary-family-community-other-12e2909e69",
+        "fact-10-126-beneficiary-farmers-enrolled-in-this-insu-7361b3c3c1"
+      ]
+    },
+    {
+      "scheme_id": "scheme-kerala-national-agricultural-insurance-scheme-na-714efbe58a",
+      "name": "National Agricultural Insurance Scheme (NAIS)",
+      "source_label": "National Agricultural Insurance Scheme (NAIS)",
+      "region": "Kerala",
+      "source_sections": [
+        "Kerala scheme profiles"
+      ],
+      "source_lines": [
+        141
+      ],
+      "fact_ids": [
+        "fact-12-142-funding-both-central-state-government-e3420a12fc",
+        "fact-12-143-funding-50-50-sharing-basis-between-centr-23257daa3f",
+        "fact-12-144-department-agriculture-department-98c06a4a72"
+      ]
+    },
+    {
+      "scheme_id": "scheme-kerala-schemes-for-integrated-pest-management-sy-ebd09799d9",
+      "name": "Schemes for Integrated Pest Management System",
+      "source_label": "Schemes for Integrated Pest Management System",
+      "region": "Kerala",
+      "source_sections": [
+        "Kerala scheme profiles"
+      ],
+      "source_lines": [
+        164
+      ],
+      "fact_ids": [
+        "fact-15-165-funding-state-government-c2c92b5928",
+        "fact-15-166-funding-100-by-state-government-2ef3cc6e31",
+        "fact-15-167-department-agriculture-department-2aa6e76fe7",
+        "fact-15-168-description-of-late-the-share-of-high-yie-35d0de6414",
+        "fact-15-169-beneficiary-other-98d352ac0a",
+        "fact-15-170-beneficiary-farmers-2da83ae2ad"
+      ]
+    },
+    {
+      "scheme_id": "scheme-kerala-sustainable-development-of-rice-based-far-52a79bc15f",
+      "name": "Sustainable Development of Rice Based Farming System",
+      "source_label": "Sustainable Development of Rice Based Farming System",
+      "region": "Kerala",
+      "source_sections": [
+        "Kerala scheme profiles"
+      ],
+      "source_lines": [
+        185
+      ],
+      "fact_ids": [
+        "fact-17-186-funding-state-government-ad6fb3942a",
+        "fact-17-187-funding-100-by-state-government-c8fdfe137e",
+        "fact-17-188-department-agriculture-department-e67e1fc1c1",
+        "fact-17-189-description-the-scheme-will-be-concentrat-b224a75667",
+        "fact-17-190-beneficiary-individual-family-community-w-bf12b788ec"
+      ]
+    },
+    {
+      "scheme_id": "scheme-kerala-rashtriya-krishi-vikas-yojana-rkvy-0213979844",
+      "name": "Rashtriya Krishi Vikas Yojana (RKVY)",
+      "source_label": "Rashtriya Krishi Vikas Yojana (RKVY)",
+      "region": "Kerala",
+      "source_sections": [
+        "Kerala scheme profiles"
+      ],
+      "source_lines": [
+        205
+      ],
+      "fact_ids": [
+        "fact-19-206-funding-central-government-7c3e9ef8bd",
+        "fact-19-207-funding-the-fund-has-been-provided-to-the-6d3efc7a12",
+        "fact-19-208-department-agriculture-department-7f57b2bde4"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "fact-row-24-245-scheme-minikit-programme-for-rice-min-a7196c04bf",
+      "fact_type": "Benefit",
+      "scheme_id": "scheme-minikit-programme-for-rice-ministry-of-agricultu-7610438375",
+      "scheme_name": "Minikit Programme for Rice: Ministry of Agriculture Sponsored by Central Government Funding Pattern The programme is 100% funded by the Government of India. Ministry/Department Department of Agriculture & Cooperation Description The objective of the scheme is to increase the productivity by popularising the use of newly released hybrid/high yielding varieties and spread the area coverage under location specific high yielding varieties/hybrids. Eligibility criteria All states are eligible to avail this scheme. How to Avail The benefits of the scheme reach the farmers through State Departments of Agriculture",
+      "region": null,
+      "source_section": null,
+      "table_index": 24,
+      "row_index": 2,
+      "source_line": 245,
+      "source_column": "Welfare Scheme Components and its benefits",
+      "value": "4. Minimum support price scheme Minimum price for a product,established by a government and supported by payments to producers in the event that the market price falls below the specified minimum price. A price support scheme can also be an agreement set in order by the government, where the government agrees to purchase the surplus of at a minimum price. For example, if a price floor were set in place for paddy, the government would be forced to purchase the resulting surplus from the paddy farmers (thereby subsidizing the farmers) and store or otherwise dispose it. The price support scheme is basically to ensure farmers a minimum support price which is worked out by the Commission for Agricultural Costs and Prices (CACP) set up by the Government of India. In the procurement operation, National Agricultural Co-operative Marketing Federation -NAFED appoints state level agencies in consultation with the State Governments who in turn involve their co-operative marketing societies for the procurement at the field level. This scheme safeguards the farmers' interest especially during periods of high production and crash in price.",
+      "evidence": "4. Minimum support price scheme Minimum price for a product,established by a government and supported by payments to producers in the event that the market price falls below the specified minimum price. A price support scheme can also be an agreement set in order by the government, where the government agrees to purchase the surplus of at a minimum price. For example, if a price floor were set in place for paddy, the government would be forced to purchase the resulting surplus from the paddy farmers (thereby subsidizing the farmers) and store or otherwise dispose it. The price support scheme is basically to ensure farmers a minimum support price which is worked out by the Commission for Agricultural Costs and Prices (CACP) set up by the Government of India. In the procurement operation, National Agricultural Co-operative Marketing Federation -NAFED appoints state level agencies in consultation with the State Governments who in turn involve their co-operative marketing societies for the procurement at the field level. This scheme safeguards the farmers' interest especially during periods of high production and crash in price.",
+      "row_evidence": {
+        "benefit": "4. Minimum support price scheme Minimum price for a product,established by a government and supported by payments to producers in the event that the market price falls below the specified minimum price. A price support scheme can also be an agreement set in order by the government, where the government agrees to purchase the surplus of at a minimum price. For example, if a price floor were set in place for paddy, the government would be forced to purchase the resulting surplus from the paddy farmers (thereby subsidizing the farmers) and store or otherwise dispose it. The price support scheme is basically to ensure farmers a minimum support price which is worked out by the Commission for Agricultural Costs and Prices (CACP) set up by the Government of India. In the procurement operation, National Agricultural Co-operative Marketing Federation -NAFED appoints state level agencies in consultation with the State Governments who in turn involve their co-operative marketing societies for the procurement at the field level. This scheme safeguards the farmers' interest especially during periods of high production and crash in price.",
+        "eligibility": "Commodity",
+        "officer": "Variety"
+      },
+      "row_id": "row-24-245-scheme-minikit-programme-for-rice-ministr-5c69ec6ac2"
+    },
+    {
+      "fact_id": "fact-row-24-245-scheme-minikit-programme-for-rice-min-bae5d02054",
+      "fact_type": "Eligibility",
+      "scheme_id": "scheme-minikit-programme-for-rice-ministry-of-agricultu-7610438375",
+      "scheme_name": "Minikit Programme for Rice: Ministry of Agriculture Sponsored by Central Government Funding Pattern The programme is 100% funded by the Government of India. Ministry/Department Department of Agriculture & Cooperation Description The objective of the scheme is to increase the productivity by popularising the use of newly released hybrid/high yielding varieties and spread the area coverage under location specific high yielding varieties/hybrids. Eligibility criteria All states are eligible to avail this scheme. How to Avail The benefits of the scheme reach the farmers through State Departments of Agriculture",
+      "region": null,
+      "source_section": null,
+      "table_index": 24,
+      "row_index": 2,
+      "source_line": 245,
+      "source_column": "Eligibility and conditions for availing the benefits",
+      "value": "Commodity",
+      "evidence": "Commodity",
+      "row_evidence": {
+        "benefit": "4. Minimum support price scheme Minimum price for a product,established by a government and supported by payments to producers in the event that the market price falls below the specified minimum price. A price support scheme can also be an agreement set in order by the government, where the government agrees to purchase the surplus of at a minimum price. For example, if a price floor were set in place for paddy, the government would be forced to purchase the resulting surplus from the paddy farmers (thereby subsidizing the farmers) and store or otherwise dispose it. The price support scheme is basically to ensure farmers a minimum support price which is worked out by the Commission for Agricultural Costs and Prices (CACP) set up by the Government of India. In the procurement operation, National Agricultural Co-operative Marketing Federation -NAFED appoints state level agencies in consultation with the State Governments who in turn involve their co-operative marketing societies for the procurement at the field level. This scheme safeguards the farmers' interest especially during periods of high production and crash in price.",
+        "eligibility": "Commodity",
+        "officer": "Variety"
+      },
+      "row_id": "row-24-245-scheme-minikit-programme-for-rice-ministr-5c69ec6ac2"
+    },
+    {
+      "fact_id": "fact-row-24-245-scheme-minikit-programme-for-rice-min-d851f29885",
+      "fact_type": "Officer",
+      "scheme_id": "scheme-minikit-programme-for-rice-ministry-of-agricultu-7610438375",
+      "scheme_name": "Minikit Programme for Rice: Ministry of Agriculture Sponsored by Central Government Funding Pattern The programme is 100% funded by the Government of India. Ministry/Department Department of Agriculture & Cooperation Description The objective of the scheme is to increase the productivity by popularising the use of newly released hybrid/high yielding varieties and spread the area coverage under location specific high yielding varieties/hybrids. Eligibility criteria All states are eligible to avail this scheme. How to Avail The benefits of the scheme reach the farmers through State Departments of Agriculture",
+      "region": null,
+      "source_section": null,
+      "table_index": 24,
+      "row_index": 2,
+      "source_line": 245,
+      "source_column": "Officer to be Contacted",
+      "value": "Variety",
+      "evidence": "Variety",
+      "row_evidence": {
+        "benefit": "4. Minimum support price scheme Minimum price for a product,established by a government and supported by payments to producers in the event that the market price falls below the specified minimum price. A price support scheme can also be an agreement set in order by the government, where the government agrees to purchase the surplus of at a minimum price. For example, if a price floor were set in place for paddy, the government would be forced to purchase the resulting surplus from the paddy farmers (thereby subsidizing the farmers) and store or otherwise dispose it. The price support scheme is basically to ensure farmers a minimum support price which is worked out by the Commission for Agricultural Costs and Prices (CACP) set up by the Government of India. In the procurement operation, National Agricultural Co-operative Marketing Federation -NAFED appoints state level agencies in consultation with the State Governments who in turn involve their co-operative marketing societies for the procurement at the field level. This scheme safeguards the farmers' interest especially during periods of high production and crash in price.",
+        "eligibility": "Commodity",
+        "officer": "Variety"
+      },
+      "row_id": "row-24-245-scheme-minikit-programme-for-rice-ministr-5c69ec6ac2",
+      "officer_designations": [
+        "Variety"
+      ]
+    },
+    {
+      "fact_id": "fact-row-24-247-scheme-minikit-programme-for-rice-min-fc376b01aa",
+      "fact_type": "Benefit",
+      "scheme_id": "scheme-minikit-programme-for-rice-ministry-of-agricultu-7610438375",
+      "scheme_name": "Minikit Programme for Rice: Ministry of Agriculture Sponsored by Central Government Funding Pattern The programme is 100% funded by the Government of India. Ministry/Department Department of Agriculture & Cooperation Description The objective of the scheme is to increase the productivity by popularising the use of newly released hybrid/high yielding varieties and spread the area coverage under location specific high yielding varieties/hybrids. Eligibility criteria All states are eligible to avail this scheme. How to Avail The benefits of the scheme reach the farmers through State Departments of Agriculture",
+      "region": null,
+      "source_section": null,
+      "table_index": 24,
+      "row_index": 3,
+      "source_line": 247,
+      "source_column": "Welfare Scheme Components and its benefits",
+      "value": "Paddy",
+      "evidence": "Paddy",
+      "row_evidence": {
+        "benefit": "Paddy",
+        "eligibility": "Common",
+        "officer": "1000"
+      },
+      "row_id": "row-24-247-scheme-minikit-programme-for-rice-ministr-302a1399d7"
+    },
+    {
+      "fact_id": "fact-row-24-247-scheme-minikit-programme-for-rice-min-c781df312a",
+      "fact_type": "Eligibility",
+      "scheme_id": "scheme-minikit-programme-for-rice-ministry-of-agricultu-7610438375",
+      "scheme_name": "Minikit Programme for Rice: Ministry of Agriculture Sponsored by Central Government Funding Pattern The programme is 100% funded by the Government of India. Ministry/Department Department of Agriculture & Cooperation Description The objective of the scheme is to increase the productivity by popularising the use of newly released hybrid/high yielding varieties and spread the area coverage under location specific high yielding varieties/hybrids. Eligibility criteria All states are eligible to avail this scheme. How to Avail The benefits of the scheme reach the farmers through State Departments of Agriculture",
+      "region": null,
+      "source_section": null,
+      "table_index": 24,
+      "row_index": 3,
+      "source_line": 247,
+      "source_column": "Eligibility and conditions for availing the benefits",
+      "value": "Common",
+      "evidence": "Common",
+      "row_evidence": {
+        "benefit": "Paddy",
+        "eligibility": "Common",
+        "officer": "1000"
+      },
+      "row_id": "row-24-247-scheme-minikit-programme-for-rice-ministr-302a1399d7"
+    },
+    {
+      "fact_id": "fact-row-24-247-scheme-minikit-programme-for-rice-min-d14edc71ef",
+      "fact_type": "Officer",
+      "scheme_id": "scheme-minikit-programme-for-rice-ministry-of-agricultu-7610438375",
+      "scheme_name": "Minikit Programme for Rice: Ministry of Agriculture Sponsored by Central Government Funding Pattern The programme is 100% funded by the Government of India. Ministry/Department Department of Agriculture & Cooperation Description The objective of the scheme is to increase the productivity by popularising the use of newly released hybrid/high yielding varieties and spread the area coverage under location specific high yielding varieties/hybrids. Eligibility criteria All states are eligible to avail this scheme. How to Avail The benefits of the scheme reach the farmers through State Departments of Agriculture",
+      "region": null,
+      "source_section": null,
+      "table_index": 24,
+      "row_index": 3,
+      "source_line": 247,
+      "source_column": "Officer to be Contacted",
+      "value": "1000",
+      "evidence": "1000",
+      "row_evidence": {
+        "benefit": "Paddy",
+        "eligibility": "Common",
+        "officer": "1000"
+      },
+      "row_id": "row-24-247-scheme-minikit-programme-for-rice-ministr-302a1399d7",
+      "officer_designations": [
+        "1000"
+      ]
+    },
+    {
+      "fact_id": "fact-row-24-248-scheme-minikit-programme-for-rice-min-561285c0d2",
+      "fact_type": "Eligibility",
+      "scheme_id": "scheme-minikit-programme-for-rice-ministry-of-agricultu-7610438375",
+      "scheme_name": "Minikit Programme for Rice: Ministry of Agriculture Sponsored by Central Government Funding Pattern The programme is 100% funded by the Government of India. Ministry/Department Department of Agriculture & Cooperation Description The objective of the scheme is to increase the productivity by popularising the use of newly released hybrid/high yielding varieties and spread the area coverage under location specific high yielding varieties/hybrids. Eligibility criteria All states are eligible to avail this scheme. How to Avail The benefits of the scheme reach the farmers through State Departments of Agriculture",
+      "region": null,
+      "source_section": null,
+      "table_index": 24,
+      "row_index": 4,
+      "source_line": 248,
+      "source_column": "Eligibility and conditions for availing the benefits",
+      "value": "Grade 'A'",
+      "evidence": "Grade 'A'",
+      "row_evidence": {
+        "benefit": "",
+        "eligibility": "Grade 'A'",
+        "officer": "1030"
+      },
+      "row_id": "row-24-248-scheme-minikit-programme-for-rice-ministr-372265be1b"
+    },
+    {
+      "fact_id": "fact-row-24-248-scheme-minikit-programme-for-rice-min-e2c718d27b",
+      "fact_type": "Officer",
+      "scheme_id": "scheme-minikit-programme-for-rice-ministry-of-agricultu-7610438375",
+      "scheme_name": "Minikit Programme for Rice: Ministry of Agriculture Sponsored by Central Government Funding Pattern The programme is 100% funded by the Government of India. Ministry/Department Department of Agriculture & Cooperation Description The objective of the scheme is to increase the productivity by popularising the use of newly released hybrid/high yielding varieties and spread the area coverage under location specific high yielding varieties/hybrids. Eligibility criteria All states are eligible to avail this scheme. How to Avail The benefits of the scheme reach the farmers through State Departments of Agriculture",
+      "region": null,
+      "source_section": null,
+      "table_index": 24,
+      "row_index": 4,
+      "source_line": 248,
+      "source_column": "Officer to be Contacted",
+      "value": "1030",
+      "evidence": "1030",
+      "row_evidence": {
+        "benefit": "",
+        "eligibility": "Grade 'A'",
+        "officer": "1030"
+      },
+      "row_id": "row-24-248-scheme-minikit-programme-for-rice-ministr-372265be1b",
+      "officer_designations": [
+        "1030"
+      ]
+    },
+    {
+      "fact_id": "fact-10-121-funding-state-government-7c64192706",
+      "fact_type": "Funding",
+      "scheme_id": "scheme-kerala-crop-insurance-scheme-df01914a3f",
+      "scheme_name": "Crop Insurance Scheme",
+      "region": "Kerala",
+      "source_section": "Kerala scheme profiles",
+      "table_index": 10,
+      "row_index": 2,
+      "source_line": 121,
+      "source_column": "Sponsored by",
+      "value": "State Government",
+      "evidence": "Sponsored by: State Government",
+      "row_id": "row-10-121-2f36308d12"
+    },
+    {
+      "fact_id": "fact-10-122-funding-100-by-state-government-166c9db2ae",
+      "fact_type": "Funding",
+      "scheme_id": "scheme-kerala-crop-insurance-scheme-df01914a3f",
+      "scheme_name": "Crop Insurance Scheme",
+      "region": "Kerala",
+      "source_section": "Kerala scheme profiles",
+      "table_index": 10,
+      "row_index": 3,
+      "source_line": 122,
+      "source_column": "Funding Pattern",
+      "value": "100% by State Government.",
+      "evidence": "Funding Pattern: 100% by State Government.",
+      "row_id": "row-10-122-8f13312212"
+    },
+    {
+      "fact_id": "fact-10-123-department-agriculture-department-465fec9864",
+      "fact_type": "Department",
+      "scheme_id": "scheme-kerala-crop-insurance-scheme-df01914a3f",
+      "scheme_name": "Crop Insurance Scheme",
+      "region": "Kerala",
+      "source_section": "Kerala scheme profiles",
+      "table_index": 10,
+      "row_index": 4,
+      "source_line": 123,
+      "source_column": "Ministry/Department",
+      "value": "Agriculture Department",
+      "evidence": "Ministry/Department: Agriculture Department",
+      "row_id": "row-10-123-8553669394"
+    },
+    {
+      "fact_id": "fact-10-124-description-farmers-in-the-state-face-pro-bee7cdbcac",
+      "fact_type": "Description",
+      "scheme_id": "scheme-kerala-crop-insurance-scheme-df01914a3f",
+      "scheme_name": "Crop Insurance Scheme",
+      "region": "Kerala",
+      "source_section": "Kerala scheme profiles",
+      "table_index": 10,
+      "row_index": 5,
+      "source_line": 124,
+      "source_column": "Description",
+      "value": "Farmers in the State face production risks on various counts, such as drought, floods, etc. A crop insurance scheme has been in operation in the State, with contribution from the participating farmers, covering 25 major crops grown in the state since 1995. The present scheme aims at revamping the crop insurance programme making it viable so as to cater to risk coverage of small and marginal farmers. Outlay of the scheme is Rs.100.00 lakhs.",
+      "evidence": "Description: Farmers in the State face production risks on various counts, such as drought, floods, etc. A crop insurance scheme has been in operation in the State, with contribution from the participating farmers, covering 25 major crops grown in the state since 1995. The present scheme aims at revamping the crop insurance programme making it viable so as to cater to risk coverage of small and marginal farmers. Outlay of the scheme is Rs.100.00 lakhs.",
+      "row_id": "row-10-124-2ddf079e8f"
+    },
+    {
+      "fact_id": "fact-10-125-beneficiary-family-community-other-12e2909e69",
+      "fact_type": "Beneficiary",
+      "scheme_id": "scheme-kerala-crop-insurance-scheme-df01914a3f",
+      "scheme_name": "Crop Insurance Scheme",
+      "region": "Kerala",
+      "source_section": "Kerala scheme profiles",
+      "table_index": 10,
+      "row_index": 6,
+      "source_line": 125,
+      "source_column": "Beneficiaries",
+      "value": "Family,Community,other,",
+      "evidence": "Beneficiaries: Family,Community,other,",
+      "row_id": "row-10-125-3bd7f18857"
+    },
+    {
+      "fact_id": "fact-10-126-beneficiary-farmers-enrolled-in-this-insu-7361b3c3c1",
+      "fact_type": "Beneficiary",
+      "scheme_id": "scheme-kerala-crop-insurance-scheme-df01914a3f",
+      "scheme_name": "Crop Insurance Scheme",
+      "region": "Kerala",
+      "source_section": "Kerala scheme profiles",
+      "table_index": 10,
+      "row_index": 7,
+      "source_line": 126,
+      "source_column": "Other Beneficiaries",
+      "value": "Farmers enrolled in this insurance scheme",
+      "evidence": "Other Beneficiaries: Farmers enrolled in this insurance scheme",
+      "row_id": "row-10-126-efc0acf7cb"
+    },
+    {
+      "fact_id": "fact-12-142-funding-both-central-state-government-e3420a12fc",
+      "fact_type": "Funding",
+      "scheme_id": "scheme-kerala-national-agricultural-insurance-scheme-na-714efbe58a",
+      "scheme_name": "National Agricultural Insurance Scheme (NAIS)",
+      "region": "Kerala",
+      "source_section": "Kerala scheme profiles",
+      "table_index": 12,
+      "row_index": 2,
+      "source_line": 142,
+      "source_column": "Sponsored by",
+      "value": "Both: Central & State Government",
+      "evidence": "Sponsored by: Both: Central & State Government",
+      "row_id": "row-12-142-80f45b6699"
+    },
+    {
+      "fact_id": "fact-12-143-funding-50-50-sharing-basis-between-centr-23257daa3f",
+      "fact_type": "Funding",
+      "scheme_id": "scheme-kerala-national-agricultural-insurance-scheme-na-714efbe58a",
+      "scheme_name": "National Agricultural Insurance Scheme (NAIS)",
+      "region": "Kerala",
+      "source_section": "Kerala scheme profiles",
+      "table_index": 12,
+      "row_index": 3,
+      "source_line": 143,
+      "source_column": "Funding Pattern",
+      "value": "50:50 sharing basis between central and state government.",
+      "evidence": "Funding Pattern: 50:50 sharing basis between central and state government.",
+      "row_id": "row-12-143-b03a1872bf"
+    },
+    {
+      "fact_id": "fact-12-144-department-agriculture-department-98c06a4a72",
+      "fact_type": "Department",
+      "scheme_id": "scheme-kerala-national-agricultural-insurance-scheme-na-714efbe58a",
+      "scheme_name": "National Agricultural Insurance Scheme (NAIS)",
+      "region": "Kerala",
+      "source_section": "Kerala scheme profiles",
+      "table_index": 12,
+      "row_index": 4,
+      "source_line": 144,
+      "source_column": "Ministry/Department",
+      "value": "Agriculture Department",
+      "evidence": "Ministry/Department: Agriculture Department",
+      "row_id": "row-12-144-9719c116d8"
+    },
+    {
+      "fact_id": "fact-15-165-funding-state-government-c2c92b5928",
+      "fact_type": "Funding",
+      "scheme_id": "scheme-kerala-schemes-for-integrated-pest-management-sy-ebd09799d9",
+      "scheme_name": "Schemes for Integrated Pest Management System",
+      "region": "Kerala",
+      "source_section": "Kerala scheme profiles",
+      "table_index": 15,
+      "row_index": 2,
+      "source_line": 165,
+      "source_column": "Sponsored by",
+      "value": "State Government",
+      "evidence": "Sponsored by: State Government",
+      "row_id": "row-15-165-a403de3b9b"
+    },
+    {
+      "fact_id": "fact-15-166-funding-100-by-state-government-2ef3cc6e31",
+      "fact_type": "Funding",
+      "scheme_id": "scheme-kerala-schemes-for-integrated-pest-management-sy-ebd09799d9",
+      "scheme_name": "Schemes for Integrated Pest Management System",
+      "region": "Kerala",
+      "source_section": "Kerala scheme profiles",
+      "table_index": 15,
+      "row_index": 3,
+      "source_line": 166,
+      "source_column": "Funding Pattern",
+      "value": "100% by State Government",
+      "evidence": "Funding Pattern: 100% by State Government",
+      "row_id": "row-15-166-3edd635714"
+    },
+    {
+      "fact_id": "fact-15-167-department-agriculture-department-2aa6e76fe7",
+      "fact_type": "Department",
+      "scheme_id": "scheme-kerala-schemes-for-integrated-pest-management-sy-ebd09799d9",
+      "scheme_name": "Schemes for Integrated Pest Management System",
+      "region": "Kerala",
+      "source_section": "Kerala scheme profiles",
+      "table_index": 15,
+      "row_index": 4,
+      "source_line": 167,
+      "source_column": "Ministry/Department",
+      "value": "Agriculture Department",
+      "evidence": "Ministry/Department: Agriculture Department",
+      "row_id": "row-15-167-2368c00353"
+    },
+    {
+      "fact_id": "fact-15-168-description-of-late-the-share-of-high-yie-35d0de6414",
+      "fact_type": "Description",
+      "scheme_id": "scheme-kerala-schemes-for-integrated-pest-management-sy-ebd09799d9",
+      "scheme_name": "Schemes for Integrated Pest Management System",
+      "region": "Kerala",
+      "source_section": "Kerala scheme profiles",
+      "table_index": 15,
+      "row_index": 5,
+      "source_line": 168,
+      "source_column": "Description",
+      "value": "Of late, the share of high yielding varieties of seeds has increased by leaps and bounds in the total quality of seeds used in the State for cultivation of food crops. These high yielding varieties are susceptible to various pests. It is in this context that the agriculture department of Government of Kerala has proposed a scheme to establish a full-fledged system of pest surveillance in a phased manner, to cover major crops of the State. The thrust of the scheme will be on biocontrol measures from a long-term perspective. The main objectives of the scheme are: 1.To keep pests and diseases of crops below Economic Threshold level by adopting an integrated pest management practice. 2.Constant pest surveillance and monitoring to ascertain pest population 3.Creating awareness among farmers on the prominent pests and diseases, which cause severe damage to crops and suggest measures to prevent them. The total outlay of the scheme is Rs. 50.00 lakh",
+      "evidence": "Description: Of late, the share of high yielding varieties of seeds has increased by leaps and bounds in the total quality of seeds used in the State for cultivation of food crops. These high yielding varieties are susceptible to various pests. It is in this context that the agriculture department of Government of Kerala has proposed a scheme to establish a full-fledged system of pest surveillance in a phased manner, to cover major crops of the State. The thrust of the scheme will be on biocontrol measures from a long-term perspective. The main objectives of the scheme are: 1.To keep pests and diseases of crops below Economic Threshold level by adopting an integrated pest management practice. 2.Constant pest surveillance and monitoring to ascertain pest population 3.Creating awareness among farmers on the prominent pests and diseases, which cause severe damage to crops and suggest measures to prevent them. The total outlay of the scheme is Rs. 50.00 lakh",
+      "row_id": "row-15-168-1abf042235"
+    },
+    {
+      "fact_id": "fact-15-169-beneficiary-other-98d352ac0a",
+      "fact_type": "Beneficiary",
+      "scheme_id": "scheme-kerala-schemes-for-integrated-pest-management-sy-ebd09799d9",
+      "scheme_name": "Schemes for Integrated Pest Management System",
+      "region": "Kerala",
+      "source_section": "Kerala scheme profiles",
+      "table_index": 15,
+      "row_index": 6,
+      "source_line": 169,
+      "source_column": "Beneficiaries",
+      "value": "other,",
+      "evidence": "Beneficiaries: other,",
+      "row_id": "row-15-169-bcc41f3008"
+    },
+    {
+      "fact_id": "fact-15-170-beneficiary-farmers-2da83ae2ad",
+      "fact_type": "Beneficiary",
+      "scheme_id": "scheme-kerala-schemes-for-integrated-pest-management-sy-ebd09799d9",
+      "scheme_name": "Schemes for Integrated Pest Management System",
+      "region": "Kerala",
+      "source_section": "Kerala scheme profiles",
+      "table_index": 15,
+      "row_index": 7,
+      "source_line": 170,
+      "source_column": "Other Beneficiaries",
+      "value": "Farmers",
+      "evidence": "Other Beneficiaries: Farmers",
+      "row_id": "row-15-170-6a5c1354a5"
+    },
+    {
+      "fact_id": "fact-17-186-funding-state-government-ad6fb3942a",
+      "fact_type": "Funding",
+      "scheme_id": "scheme-kerala-sustainable-development-of-rice-based-far-52a79bc15f",
+      "scheme_name": "Sustainable Development of Rice Based Farming System",
+      "region": "Kerala",
+      "source_section": "Kerala scheme profiles",
+      "table_index": 17,
+      "row_index": 2,
+      "source_line": 186,
+      "source_column": "Sponsored by",
+      "value": "State Government",
+      "evidence": "Sponsored by: State Government",
+      "row_id": "row-17-186-b177264fea"
+    },
+    {
+      "fact_id": "fact-17-187-funding-100-by-state-government-c8fdfe137e",
+      "fact_type": "Funding",
+      "scheme_id": "scheme-kerala-sustainable-development-of-rice-based-far-52a79bc15f",
+      "scheme_name": "Sustainable Development of Rice Based Farming System",
+      "region": "Kerala",
+      "source_section": "Kerala scheme profiles",
+      "table_index": 17,
+      "row_index": 3,
+      "source_line": 187,
+      "source_column": "Funding Pattern",
+      "value": "100% by State Government.",
+      "evidence": "Funding Pattern: 100% by State Government.",
+      "row_id": "row-17-187-d23ed49efb"
+    },
+    {
+      "fact_id": "fact-17-188-department-agriculture-department-e67e1fc1c1",
+      "fact_type": "Department",
+      "scheme_id": "scheme-kerala-sustainable-development-of-rice-based-far-52a79bc15f",
+      "scheme_name": "Sustainable Development of Rice Based Farming System",
+      "region": "Kerala",
+      "source_section": "Kerala scheme profiles",
+      "table_index": 17,
+      "row_index": 4,
+      "source_line": 188,
+      "source_column": "Ministry/Department",
+      "value": "Agriculture Department",
+      "evidence": "Ministry/Department: Agriculture Department",
+      "row_id": "row-17-188-d6d9e727e3"
+    },
+    {
+      "fact_id": "fact-17-189-description-the-scheme-will-be-concentrat-b224a75667",
+      "fact_type": "Description",
+      "scheme_id": "scheme-kerala-sustainable-development-of-rice-based-far-52a79bc15f",
+      "scheme_name": "Sustainable Development of Rice Based Farming System",
+      "region": "Kerala",
+      "source_section": "Kerala scheme profiles",
+      "table_index": 17,
+      "row_index": 5,
+      "source_line": 189,
+      "source_column": "Description",
+      "value": "The Scheme will be concentrated in three major rice-growing tracts of the State for augmenting rice productivity. The ultimate objective of the project is to increase average productivity of rice to around 3 tonnes per hectre.The project is proposed to be implemented through Kudumbasree, self help group of rural women, local self governments in association with research institutions and financial institutions.Group farming samithies/Padasekhara samithies will constitute the nucleus of the programme. The total outlay of the scheme is Rs.2300.00 lakhs.",
+      "evidence": "Description: The Scheme will be concentrated in three major rice-growing tracts of the State for augmenting rice productivity. The ultimate objective of the project is to increase average productivity of rice to around 3 tonnes per hectre.The project is proposed to be implemented through Kudumbasree, self help group of rural women, local self governments in association with research institutions and financial institutions.Group farming samithies/Padasekhara samithies will constitute the nucleus of the programme. The total outlay of the scheme is Rs.2300.00 lakhs.",
+      "row_id": "row-17-189-a326345165"
+    },
+    {
+      "fact_id": "fact-17-190-beneficiary-individual-family-community-w-bf12b788ec",
+      "fact_type": "Beneficiary",
+      "scheme_id": "scheme-kerala-sustainable-development-of-rice-based-far-52a79bc15f",
+      "scheme_name": "Sustainable Development of Rice Based Farming System",
+      "region": "Kerala",
+      "source_section": "Kerala scheme profiles",
+      "table_index": 17,
+      "row_index": 6,
+      "source_line": 190,
+      "source_column": "Beneficiaries",
+      "value": "Individual,Family,Community,Women,Children,",
+      "evidence": "Beneficiaries: Individual,Family,Community,Women,Children,",
+      "row_id": "row-17-190-08ff5d8781"
+    },
+    {
+      "fact_id": "fact-19-206-funding-central-government-7c3e9ef8bd",
+      "fact_type": "Funding",
+      "scheme_id": "scheme-kerala-rashtriya-krishi-vikas-yojana-rkvy-0213979844",
+      "scheme_name": "Rashtriya Krishi Vikas Yojana (RKVY)",
+      "region": "Kerala",
+      "source_section": "Kerala scheme profiles",
+      "table_index": 19,
+      "row_index": 2,
+      "source_line": 206,
+      "source_column": "Sponsored by",
+      "value": "Central Government",
+      "evidence": "Sponsored by: Central Government",
+      "row_id": "row-19-206-52d954430a"
+    },
+    {
+      "fact_id": "fact-19-207-funding-the-fund-has-been-provided-to-the-6d3efc7a12",
+      "fact_type": "Funding",
+      "scheme_id": "scheme-kerala-rashtriya-krishi-vikas-yojana-rkvy-0213979844",
+      "scheme_name": "Rashtriya Krishi Vikas Yojana (RKVY)",
+      "region": "Kerala",
+      "source_section": "Kerala scheme profiles",
+      "table_index": 19,
+      "row_index": 3,
+      "source_line": 207,
+      "source_column": "Funding Pattern",
+      "value": "The fund has been provided to the State as 100% Grant.",
+      "evidence": "Funding Pattern: The fund has been provided to the State as 100% Grant.",
+      "row_id": "row-19-207-e9333d95c2"
+    },
+    {
+      "fact_id": "fact-19-208-department-agriculture-department-7f57b2bde4",
+      "fact_type": "Department",
+      "scheme_id": "scheme-kerala-rashtriya-krishi-vikas-yojana-rkvy-0213979844",
+      "scheme_name": "Rashtriya Krishi Vikas Yojana (RKVY)",
+      "region": "Kerala",
+      "source_section": "Kerala scheme profiles",
+      "table_index": 19,
+      "row_index": 4,
+      "source_line": 208,
+      "source_column": "Ministry/Department",
+      "value": "Agriculture Department",
+      "evidence": "Ministry/Department: Agriculture Department",
+      "row_id": "row-19-208-a30511a1ad"
+    }
+  ],
+  "entities": [
+    {
+      "entity_id": "scheme-integrated-cereal-development-programme-icdp-ric-80b3b58519",
+      "entity_type": "Scheme",
+      "name": "Integrated Cereal Development Programme (ICDP)-Rice Sponsored by Central Government Funding Pattern - 100 % central sponsored Description The major programme components covered under the ICDP-Rice are as under : i) Field Demonstration ii) Farmers Field School iii) IPM Demonstration iv) Seed Distribution v) Farmers Training vi) Sprayer P.P. Equipment vii) Hand Tool viii) Farm Implements ix) Power Tiller Eligibility criteria - All Categories of Farmers Beneficiaries - Individual,Family,Community,Women,other Details - Subsidy is available under the Scheme on various components including agriculture implements such as Plant Protection Equipments. Subsidy is also available on certified quality seeds and IPM demonstrations. Subsidy per farmer or per activity should not exceed 25% of the cost or the present subsidy level approved under the schemes, whichever is lower How to Avail - Selection of beneficiaries to be done through recommendation of District Agriculture Officer",
+      "region_contexts": [],
+      "fact_ids": [],
+      "source_sections": []
+    },
+    {
+      "entity_id": "scheme-minikit-programme-for-rice-ministry-of-agricultu-7610438375",
+      "entity_type": "Scheme",
+      "name": "Minikit Programme for Rice: Ministry of Agriculture Sponsored by Central Government Funding Pattern The programme is 100% funded by the Government of India. Ministry/Department Department of Agriculture & Cooperation Description The objective of the scheme is to increase the productivity by popularising the use of newly released hybrid/high yielding varieties and spread the area coverage under location specific high yielding varieties/hybrids. Eligibility criteria All states are eligible to avail this scheme. How to Avail The benefits of the scheme reach the farmers through State Departments of Agriculture",
+      "region_contexts": [],
+      "fact_ids": [
+        "fact-row-24-245-scheme-minikit-programme-for-rice-min-a7196c04bf",
+        "fact-row-24-245-scheme-minikit-programme-for-rice-min-bae5d02054",
+        "fact-row-24-245-scheme-minikit-programme-for-rice-min-d851f29885",
+        "fact-row-24-247-scheme-minikit-programme-for-rice-min-fc376b01aa",
+        "fact-row-24-247-scheme-minikit-programme-for-rice-min-c781df312a",
+        "fact-row-24-247-scheme-minikit-programme-for-rice-min-d14edc71ef",
+        "fact-row-24-248-scheme-minikit-programme-for-rice-min-561285c0d2",
+        "fact-row-24-248-scheme-minikit-programme-for-rice-min-e2c718d27b"
+      ],
+      "source_sections": []
+    },
+    {
+      "entity_id": "scheme-national-agricult-ural-insurance-scheme-nais-ben-86c3acabbe",
+      "entity_type": "Scheme",
+      "name": "National Agricult-ural Insurance Scheme (NAIS) Beneficiaries: Scheme is available to all farmers loanee and non-loanee both irrespective of the size of their holding. Objectives/facilities: To provide insurance coverage and financial support to the farmers in the event of failure of any of the notified crop as a result of natural calamities, pests and diseases attack. To encourage the farmers to adopt progressive farming practices, high value in-puts and high technology in agriculture. To help to stabilize farm incomes, particularly in disaster years. General Insurance Corporation of India (GIC) is the Implementing Agency. Sum insured may extend to the value of threshold yield of the area insured. Provides subsidy of 50 percent in premium of small and marginal farmers. The subsidy will be phased out over a period of 5 years on sunset basis",
+      "region_contexts": [],
+      "fact_ids": [],
+      "source_sections": []
+    },
+    {
+      "entity_id": "scheme-kerala-crop-insurance-scheme-df01914a3f",
+      "entity_type": "Scheme",
+      "name": "Crop Insurance Scheme",
+      "region_contexts": [
+        "Kerala"
+      ],
+      "fact_ids": [
+        "fact-10-121-funding-state-government-7c64192706",
+        "fact-10-122-funding-100-by-state-government-166c9db2ae",
+        "fact-10-123-department-agriculture-department-465fec9864",
+        "fact-10-124-description-farmers-in-the-state-face-pro-bee7cdbcac",
+        "fact-10-125-beneficiary-family-community-other-12e2909e69",
+        "fact-10-126-beneficiary-farmers-enrolled-in-this-insu-7361b3c3c1"
+      ],
+      "source_sections": [
+        "Kerala scheme profiles"
+      ]
+    },
+    {
+      "entity_id": "scheme-kerala-national-agricultural-insurance-scheme-na-714efbe58a",
+      "entity_type": "Scheme",
+      "name": "National Agricultural Insurance Scheme (NAIS)",
+      "region_contexts": [
+        "Kerala"
+      ],
+      "fact_ids": [
+        "fact-12-142-funding-both-central-state-government-e3420a12fc",
+        "fact-12-143-funding-50-50-sharing-basis-between-centr-23257daa3f",
+        "fact-12-144-department-agriculture-department-98c06a4a72"
+      ],
+      "source_sections": [
+        "Kerala scheme profiles"
+      ]
+    },
+    {
+      "entity_id": "scheme-kerala-schemes-for-integrated-pest-management-sy-ebd09799d9",
+      "entity_type": "Scheme",
+      "name": "Schemes for Integrated Pest Management System",
+      "region_contexts": [
+        "Kerala"
+      ],
+      "fact_ids": [
+        "fact-15-165-funding-state-government-c2c92b5928",
+        "fact-15-166-funding-100-by-state-government-2ef3cc6e31",
+        "fact-15-167-department-agriculture-department-2aa6e76fe7",
+        "fact-15-168-description-of-late-the-share-of-high-yie-35d0de6414",
+        "fact-15-169-beneficiary-other-98d352ac0a",
+        "fact-15-170-beneficiary-farmers-2da83ae2ad"
+      ],
+      "source_sections": [
+        "Kerala scheme profiles"
+      ]
+    },
+    {
+      "entity_id": "scheme-kerala-sustainable-development-of-rice-based-far-52a79bc15f",
+      "entity_type": "Scheme",
+      "name": "Sustainable Development of Rice Based Farming System",
+      "region_contexts": [
+        "Kerala"
+      ],
+      "fact_ids": [
+        "fact-17-186-funding-state-government-ad6fb3942a",
+        "fact-17-187-funding-100-by-state-government-c8fdfe137e",
+        "fact-17-188-department-agriculture-department-e67e1fc1c1",
+        "fact-17-189-description-the-scheme-will-be-concentrat-b224a75667",
+        "fact-17-190-beneficiary-individual-family-community-w-bf12b788ec"
+      ],
+      "source_sections": [
+        "Kerala scheme profiles"
+      ]
+    },
+    {
+      "entity_id": "scheme-kerala-rashtriya-krishi-vikas-yojana-rkvy-0213979844",
+      "entity_type": "Scheme",
+      "name": "Rashtriya Krishi Vikas Yojana (RKVY)",
+      "region_contexts": [
+        "Kerala"
+      ],
+      "fact_ids": [
+        "fact-19-206-funding-central-government-7c3e9ef8bd",
+        "fact-19-207-funding-the-fund-has-been-provided-to-the-6d3efc7a12",
+        "fact-19-208-department-agriculture-department-7f57b2bde4"
+      ],
+      "source_sections": [
+        "Kerala scheme profiles"
+      ]
+    },
+    {
+      "entity_id": "officer-variety-21e7a8ba50",
+      "entity_type": "Officer",
+      "name": "Variety",
+      "fact_ids": [
+        "fact-row-24-245-scheme-minikit-programme-for-rice-min-d851f29885"
+      ],
+      "scheme_ids": [
+        "scheme-minikit-programme-for-rice-ministry-of-agricultu-7610438375"
+      ]
+    },
+    {
+      "entity_id": "officer-1000-e3cbba8883",
+      "entity_type": "Officer",
+      "name": "1000",
+      "fact_ids": [
+        "fact-row-24-247-scheme-minikit-programme-for-rice-min-d14edc71ef"
+      ],
+      "scheme_ids": [
+        "scheme-minikit-programme-for-rice-ministry-of-agricultu-7610438375"
+      ]
+    },
+    {
+      "entity_id": "officer-1030-5410535eba",
+      "entity_type": "Officer",
+      "name": "1030",
+      "fact_ids": [
+        "fact-row-24-248-scheme-minikit-programme-for-rice-min-e2c718d27b"
+      ],
+      "scheme_ids": [
+        "scheme-minikit-programme-for-rice-ministry-of-agricultu-7610438375"
+      ]
+    },
+    {
+      "entity_id": "department-agriculture-department-9bf84de124",
+      "entity_type": "Department",
+      "name": "Agriculture Department",
+      "fact_ids": [
+        "fact-10-123-department-agriculture-department-465fec9864",
+        "fact-12-144-department-agriculture-department-98c06a4a72",
+        "fact-15-167-department-agriculture-department-2aa6e76fe7",
+        "fact-17-188-department-agriculture-department-e67e1fc1c1",
+        "fact-19-208-department-agriculture-department-7f57b2bde4"
+      ],
+      "scheme_ids": [
+        "scheme-kerala-crop-insurance-scheme-df01914a3f",
+        "scheme-kerala-national-agricultural-insurance-scheme-na-714efbe58a",
+        "scheme-kerala-schemes-for-integrated-pest-management-sy-ebd09799d9",
+        "scheme-kerala-sustainable-development-of-rice-based-far-52a79bc15f",
+        "scheme-kerala-rashtriya-krishi-vikas-yojana-rkvy-0213979844"
+      ]
+    },
+    {
+      "entity_id": "beneficiary-family-community-other-291c760274",
+      "entity_type": "Beneficiary",
+      "name": "Family,Community,other,",
+      "fact_ids": [
+        "fact-10-125-beneficiary-family-community-other-12e2909e69"
+      ],
+      "scheme_ids": [
+        "scheme-kerala-crop-insurance-scheme-df01914a3f"
+      ]
+    },
+    {
+      "entity_id": "beneficiary-farmers-enrolled-in-this-insurance-scheme-707e8bc060",
+      "entity_type": "Beneficiary",
+      "name": "Farmers enrolled in this insurance scheme",
+      "fact_ids": [
+        "fact-10-126-beneficiary-farmers-enrolled-in-this-insu-7361b3c3c1"
+      ],
+      "scheme_ids": [
+        "scheme-kerala-crop-insurance-scheme-df01914a3f"
+      ]
+    },
+    {
+      "entity_id": "beneficiary-other-f327bbe69f",
+      "entity_type": "Beneficiary",
+      "name": "other,",
+      "fact_ids": [
+        "fact-15-169-beneficiary-other-98d352ac0a"
+      ],
+      "scheme_ids": [
+        "scheme-kerala-schemes-for-integrated-pest-management-sy-ebd09799d9"
+      ]
+    },
+    {
+      "entity_id": "beneficiary-farmers-f386230ab6",
+      "entity_type": "Beneficiary",
+      "name": "Farmers",
+      "fact_ids": [
+        "fact-15-170-beneficiary-farmers-2da83ae2ad"
+      ],
+      "scheme_ids": [
+        "scheme-kerala-schemes-for-integrated-pest-management-sy-ebd09799d9"
+      ]
+    },
+    {
+      "entity_id": "beneficiary-individual-family-community-women-children-11e60133b2",
+      "entity_type": "Beneficiary",
+      "name": "Individual,Family,Community,Women,Children,",
+      "fact_ids": [
+        "fact-17-190-beneficiary-individual-family-community-w-bf12b788ec"
+      ],
+      "scheme_ids": [
+        "scheme-kerala-sustainable-development-of-rice-based-far-52a79bc15f"
+      ]
+    }
+  ],
+  "table_summary": [
+    {
+      "table_index": 24,
+      "table_type": "benefit_eligibility_officer",
+      "region": null,
+      "scheme": "National Agricult-ural Insurance Scheme (NAIS) Beneficiaries: Scheme is available to all farmers loanee and non-loanee both irrespective of the size of their holding. Objectives/facilities: To provide insurance coverage and financial support to the farmers in the event of failure of any of the notified crop as a result of natural calamities, pests and diseases attack. To encourage the farmers to adopt progressive farming practices, high value in-puts and high technology in agriculture. To help to stabilize farm incomes, particularly in disaster years. General Insurance Corporation of India (GIC) is the Implementing Agency. Sum insured may extend to the value of threshold yield of the area insured. Provides subsidy of 50 percent in premium of small and marginal farmers. The subsidy will be phased out over a period of 5 years on sunset basis",
+      "row_count": 3,
+      "headers": [
+        "Welfare Scheme Components and its benefits",
+        "Eligibility and conditions for availing the benefits",
+        "Officer to be Contacted"
+      ],
+      "start_line": 242
+    },
+    {
+      "table_index": 10,
+      "table_type": "kerala_scheme_profile",
+      "region": "Kerala",
+      "row_count": 6,
+      "start_line": 118
+    },
+    {
+      "table_index": 11,
+      "table_type": "kerala_scheme_profile",
+      "region": "Kerala",
+      "row_count": 0,
+      "start_line": 130
+    },
+    {
+      "table_index": 12,
+      "table_type": "kerala_scheme_profile",
+      "region": "Kerala",
+      "row_count": 3,
+      "start_line": 139
+    },
+    {
+      "table_index": 15,
+      "table_type": "kerala_scheme_profile",
+      "region": "Kerala",
+      "row_count": 6,
+      "start_line": 162
+    },
+    {
+      "table_index": 16,
+      "table_type": "kerala_scheme_profile",
+      "region": "Kerala",
+      "row_count": 0,
+      "start_line": 174
+    },
+    {
+      "table_index": 17,
+      "table_type": "kerala_scheme_profile",
+      "region": "Kerala",
+      "row_count": 5,
+      "start_line": 183
+    },
+    {
+      "table_index": 18,
+      "table_type": "kerala_scheme_profile",
+      "region": "Kerala",
+      "row_count": 0,
+      "start_line": 194
+    },
+    {
+      "table_index": 19,
+      "table_type": "kerala_scheme_profile",
+      "region": "Kerala",
+      "row_count": 3,
+      "start_line": 203
+    }
+  ],
+  "validation": {
+    "passed": true,
+    "checks": [
+      {
+        "check": "Every fact references an existing scheme",
+        "passed": true,
+        "count": 31
+      },
+      {
+        "check": "Every officer fact retains exact source-cell evidence",
+        "passed": true,
+        "count": 3
+      },
+      {
+        "check": "Facts are not merged across source rows",
+        "passed": true,
+        "count": 31
+      },
+      {
+        "check": "No empty fact values",
+        "passed": true,
+        "count": 31
+      },
+      {
+        "check": "Scheme fact references resolve",
+        "passed": true,
+        "count": 31
+      }
+    ]
+  },
+  "review_notes": [
+    "Facts from benefit/eligibility/officer tables are retained per original row.",
+    "Blank cells remain blank; values are never carried forward from another row.",
+    "Officer slash-separated titles are split only in the normalized entity view; the original officer cell remains in each fact as evidence.",
+    "This file is not imported into Neo4j. Review scheme names, regions and facts first."
+  ]
+}
